@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import { ImageCarousel } from "./ImageCarousel";
 import { Shield, Plus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useQuote } from "@/context/QuoteContext";
@@ -23,26 +23,16 @@ export function ProductCard({ product, onOpen, priority }: Props) {
   return (
     <div className="bg-white rounded-[6px] border border-line hover:shadow-[0_8px_24px_rgba(19,41,75,.09)] transition-shadow flex flex-col">
       {/* Image */}
-      <button
-        className="relative aspect-4/3 w-full overflow-hidden rounded-t-[6px] bg-surface cursor-pointer"
-        onClick={() => onOpen(product)}
-        aria-label={`View ${product.name}`}
-      >
-        {product.images[0] ? (
-          <Image
-            src={product.images[0]}
-            alt={product.name}
-            fill
-            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
-            className="object-contain p-4 hover:scale-105 transition-transform duration-200"
-            priority={priority}
-          />
-        ) : (
-          <div className="flex items-center justify-center h-full text-slate-400 font-mono-brand text-[10px] tracking-widest">
-            {product.ph}
-          </div>
-        )}
-      </button>
+      <div className="overflow-hidden rounded-t-[6px]">
+        <ImageCarousel
+          images={product.images}
+          alt={product.name}
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+          priority={priority}
+          onSlideClick={() => onOpen(product)}
+          placeholder={product.ph}
+        />
+      </div>
 
       {/* Info */}
       <div className="p-4 flex flex-col gap-2 flex-1">

@@ -1,10 +1,9 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { productSlug } from "@/lib/slug";
+import { ProductGallery } from "./ProductGallery";
 import { alternatePartNumbers } from "@/lib/part-numbers";
 import {
   Dialog,
@@ -28,7 +27,6 @@ type Props = {
 
 export function ProductDialog({ product, open, onClose }: Props) {
   const { add, isInQuote } = useQuote();
-  const [activeImg, setActiveImg] = useState(0);
 
   if (!product) return null;
 
@@ -51,46 +49,13 @@ export function ProductDialog({ product, open, onClose }: Props) {
         <div className="grid grid-cols-1 md:grid-cols-[40%_60%]">
           {/* Image panel */}
           <div className="bg-white p-5 flex flex-col gap-3 md:border-r border-b md:border-b-0 border-line">
-            <div className="relative aspect-square w-full rounded-[6px] overflow-hidden bg-surface">
-              {product.images[activeImg] ? (
-                <Image
-                  src={product.images[activeImg]}
-                  alt={product.name}
-                  fill
-                  sizes="(max-width: 640px) 100vw, 240px"
-                  className="object-contain p-3"
-                />
-              ) : (
-                <div className="flex items-center justify-center h-full text-slate-400 font-mono-brand text-[10px] tracking-widest">
-                  {product.ph}
-                </div>
-              )}
-            </div>
-            {product.images.length > 1 && (
-              <div className="flex gap-2 flex-wrap">
-                {product.images.map((img, i) => (
-                  <button
-                    key={i}
-                    type="button"
-                    onClick={() => setActiveImg(i)}
-                    title={`View product image ${i + 1}`}
-                    className={`relative w-12 h-12 rounded border-2 overflow-hidden transition-colors ${
-                      i === activeImg
-                        ? "border-carolina"
-                        : "border-line hover:border-slate-400"
-                    }`}
-                  >
-                    <Image
-                      src={img}
-                      alt=""
-                      fill
-                      sizes="48px"
-                      className="object-contain p-1"
-                    />
-                  </button>
-                ))}
-              </div>
-            )}
+            <ProductGallery
+              key={product.id}
+              images={product.images}
+              alt={product.name}
+              placeholder={product.ph}
+              sizes="(max-width: 768px) 100vw, 720px"
+            />
           </div>
 
           {/* Info panel */}

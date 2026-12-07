@@ -388,13 +388,13 @@ function QuoteRow({ item, setQty, remove }: QuoteRowProps) {
   return (
     <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 px-5 py-4 bg-white">
       {/* Thumbnail */}
-      <div className="relative w-14 h-14 shrink-0 rounded border border-line bg-surface overflow-hidden">
+      <div className="relative w-16 h-16 shrink-0 rounded border border-line bg-white overflow-hidden">
         {item.image ? (
           <Image
             src={item.image}
             alt={item.name}
             fill
-            sizes="56px"
+            sizes="64px"
             className="object-contain p-1"
           />
         ) : (

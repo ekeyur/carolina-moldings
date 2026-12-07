@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { pageMetadata } from "@/lib/seo";
 import { AddToQuoteButton } from "@/components/catalog/AddToQuoteButton";
+import { ProductGallery } from "@/components/catalog/ProductGallery";
 import {
   DATALOGGING_100G_PART_IDS,
   ertProducts,
@@ -118,7 +119,7 @@ export default async function ProductPage({
   const category = getCategory(product.cat);
   const brand = primaryBrandFor(product);
   const related = relatedProducts(product);
-  const image = product.images?.[0];
+  const images = product.images.filter(Boolean);
   const cover = isIndexCover(product);
   const fits = product.fits ? formatFits(product.fits) : undefined;
   const alts = alternatePartNumbers(product);
@@ -148,7 +149,9 @@ export default async function ProductPage({
             : undefined,
           description: product.desc || undefined,
           category: category?.name,
-          image: image ? `${SITE_URL}${image}` : undefined,
+          image: images.length
+            ? images.map((src) => `${SITE_URL}${src}`)
+            : undefined,
           material: product.material || undefined,
           brand: { "@type": "Brand", name: "Carolina Moldings" },
           manufacturer: { "@id": `${SITE_URL}/#business` },
@@ -220,23 +223,14 @@ export default async function ProductPage({
       </nav>
 
       <article className="max-w-310 mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
-        {/* Image */}
-        <div className="relative aspect-square w-full rounded-[6px] border border-line bg-surface overflow-hidden">
-          {image ? (
-            <Image
-              src={image}
-              alt={product.name}
-              fill
-              sizes="(max-width: 768px) 100vw, 480px"
-              className="object-contain p-6"
-              priority
-            />
-          ) : (
-            <div className="flex h-full items-center justify-center text-slate-400 font-mono-brand text-xs tracking-widest">
-              {product.ph}
-            </div>
-          )}
-        </div>
+        {/* Images: hover to magnify, thumbnails to switch */}
+        <ProductGallery
+          images={product.images}
+          alt={product.name}
+          placeholder={product.ph}
+          sizes="(max-width: 768px) 100vw, 1000px"
+          priority
+        />
 
         {/* Info */}
         <div className="flex flex-col gap-5">
