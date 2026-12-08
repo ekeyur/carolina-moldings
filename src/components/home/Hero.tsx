@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const trustItems = [
@@ -41,9 +42,10 @@ export function Hero() {
             <Button
               render={<Link href="/catalog" />}
               nativeButton={false}
-              className="w-full sm:w-auto bg-brand-red hover:bg-red-700 text-white font-semibold rounded-[3px] px-6"
+              className="group w-full sm:w-auto bg-brand-red hover:bg-red-700 text-white font-semibold rounded-[3px] px-6 gap-2 shadow-[0_6px_16px_rgba(185,28,28,.25)] motion-safe:animate-nudge hover:animate-none"
             >
               Browse the Catalog
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Button>
             <Button
               render={<Link href="/contact" />}

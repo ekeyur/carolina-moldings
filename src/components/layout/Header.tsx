@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { ListOrdered, Menu } from "lucide-react";
+import { LayoutGrid, ListOrdered, Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import {
@@ -30,28 +30,75 @@ function NavLinks({ onClick, mobile }: { onClick?: () => void; mobile?: boolean 
   const pathname = usePathname();
   return (
     <>
-      {navLinks.map(({ href, label }) => (
-        <Link
-          key={href}
-          href={href}
-          onClick={onClick}
-          className={cn(
-            mobile
-              ? "flex items-center px-3 py-3 rounded-lg text-base font-medium transition-colors"
-              : "text-ink font-medium text-sm hover:text-brand-red transition-colors relative pb-1",
-            mobile && pathname === href
-              ? "text-brand-red bg-brand-red/8 font-semibold"
-              : mobile
-                ? "text-ink hover:text-brand-red hover:bg-muted"
-                : pathname === href
-                  ? "text-brand-red after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-brand-red"
-                  : "",
-          )}
-        >
-          {label}
-        </Link>
-      ))}
+      {navLinks.map(({ href, label }) =>
+        href === "/catalog" && !mobile ? (
+          <CatalogPill key={href} active={pathname.startsWith("/catalog")} />
+        ) : (
+          <Link
+            key={href}
+            href={href}
+            onClick={onClick}
+            className={cn(
+              mobile
+                ? "flex items-center px-3 py-3 rounded-lg text-base font-medium transition-colors"
+                : "text-ink font-medium text-sm hover:text-brand-red transition-colors relative pb-1",
+              mobile && pathname === href
+                ? "text-brand-red bg-brand-red/8 font-semibold"
+                : mobile
+                  ? "text-ink hover:text-brand-red hover:bg-muted"
+                  : pathname === href
+                    ? "text-brand-red after:absolute after:bottom-0 after:left-0 after:right-0 after:h-0.5 after:bg-brand-red"
+                    : "",
+            )}
+          >
+            {label}
+          </Link>
+        ),
+      )}
     </>
+  );
+}
+
+/**
+ * The catalog is what most visitors want, so its link is a tinted pill that
+ * gives a small hop every few seconds (motion-safe only, paused on hover and
+ * once you're in the catalog).
+ */
+function CatalogPill({
+  active,
+  className,
+  onClick,
+}: {
+  active: boolean;
+  className?: string;
+  onClick?: () => void;
+}) {
+  return (
+    <Link
+      href="/catalog"
+      onClick={onClick}
+      aria-current={active ? "page" : undefined}
+      className={cn(
+        "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold transition-colors",
+        active
+          ? "bg-carolina text-white"
+          : "bg-carolina/12 text-carolina-ink ring-1 ring-carolina/30 hover:bg-carolina hover:text-white motion-safe:animate-nudge hover:animate-none",
+        className,
+      )}
+    >
+      <LayoutGrid className="h-3.5 w-3.5" />
+      Catalog
+    </Link>
+  );
+}
+
+function MobileCatalogPill() {
+  const pathname = usePathname();
+  return (
+    <CatalogPill
+      active={pathname.startsWith("/catalog")}
+      className="md:hidden"
+    />
   );
 }
 
@@ -89,6 +136,8 @@ export function Header() {
 
         {/* Quote button + mobile menu */}
         <div className="flex items-center gap-3">
+          {/* On phones the nav lives in the menu sheet; keep Catalog visible. */}
+          <MobileCatalogPill />
           <Button
             render={<Link href="/quote" />}
             nativeButton={false}

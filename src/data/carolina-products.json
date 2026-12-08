@@ -62,7 +62,11 @@
         "Security System Kit available"
       ],
       "desc": "Index cover for American / Honeywell AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters. Comes with or without the Sure Seal preapplied gasket.",
-      "images": ["/products/a101.webp", "/products/a101-1.webp", "/products/a101-2.webp"]
+      "images": [
+        "/products/a101.webp",
+        "/products/a101-1.webp",
+        "/products/a101-2.webp"
+      ]
     },
     {
       "id": "a101os",
@@ -158,7 +162,11 @@
         "Available with or without Sure Seal gasket"
       ],
       "desc": "Index cover for Rockwell / Xylem 150 and 415 short-screw meters.",
-      "images": ["/products/r103.webp", "/products/r103-1.webp", "/products/r103-2.webp"]
+      "images": [
+        "/products/r103.webp",
+        "/products/r103-1.webp",
+        "/products/r103-2.webp"
+      ]
     },
     {
       "id": "r103os",
@@ -326,7 +334,11 @@
       "pack": "500 / Bag",
       "fits": "Rockwell & Sprague residential hand-hole",
       "desc": "Fits Rockwell and Sprague residential hand-hole plates. Uses Snap Seal #1 and a 10-24 pan-head screw.",
-      "images": ["/products/cup1.webp", "/products/cup1-1.webp", "/products/cup1-2.webp"]
+      "images": [
+        "/products/cup1.webp",
+        "/products/cup1-1.webp",
+        "/products/cup1-2.webp"
+      ]
     },
     {
       "id": "cup2",
@@ -406,13 +418,13 @@
     },
     {
       "id": "cupabp",
-      "name": "Cup ABP — American Baseplate",
+      "name": "Cup ABP — American Baseplate, Rockwell Hand-Hole",
       "partNo": "Cup ABP",
       "cat": "tamper",
       "ph": "SECURITY CUP",
       "material": "Molded polymer",
       "pack": "As needed",
-      "fits": "American commercial baseplate",
+      "fits": "American commercial baseplate, Rockwell Commercial Hand-Hole",
       "bullets": [
         "Seals with Snap Seal #3",
         "Mounts with the 34-S fillister screw"
