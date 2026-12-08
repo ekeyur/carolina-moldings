@@ -47,7 +47,7 @@ export default function ContactPage() {
               </p>
               <a
                 href="mailto:contact@carolinamoldings.com"
-                className="text-carolina hover:text-carolina/80 transition-colors text-sm font-medium break-all"
+                className="text-carolina-ink hover:text-navy transition-colors text-sm font-medium break-all"
               >
                 contact@carolinamoldings.com
               </a>

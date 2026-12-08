@@ -111,6 +111,29 @@
       "images": ["/products/a103.webp", "/products/a103-1.webp"]
     },
     {
+      "id": "a103cc",
+      "name": "A-103 Index Cover with Base Plate",
+      "partNo": "A-103-CC",
+      "cat": "index",
+      "brand": "American / Honeywell",
+      "ph": "INDEX COVER",
+      "material": "Polycarbonate",
+      "pack": "48 / Case",
+      "fits": "American 35B–500B, AL-800–AL5000",
+      "tamperCompatible": true,
+      "kit": true,
+      "bullets": [
+        "Compatible with 2 Tophat security plugs (not included)",
+        "Security System Kit available"
+      ],
+      "desc": "Index cover for American 35B–500B, AL-800–AL5000 and Turbine meters. Includes the optional Sure Seal preapplied gasket.",
+      "images": [
+        "/products/a103cc.webp",
+        "/products/a103cc-1.webp",
+        "/products/a103cc-2.webp"
+      ]
+    },
+    {
       "id": "a103os",
       "name": "A-103 OS Index Cover",
       "partNo": "A-103 OS",

@@ -50,13 +50,13 @@
   --color-ink: #16202E;
   --color-slate-700: #46586E;
   --color-slate-600: #5B6B7F;
-  --color-slate-500: #7E8DA0;
-  --color-slate-400: #94A3B5;
+  --color-slate-500: #617085; /* ≥4.5:1 on white & surface-2 (WCAG AA) */
+  --color-slate-400: #64748B; /* ≥4.5:1 on white & surface */
   --color-line: #E3E8EF;
   --color-surface: #F8FAFC;
   --color-surface-2: #F4F7FA;
   --color-green-bg: #EAF7F0;
-  --color-green: #1F8A5B;
+  --color-green: #1B7D52; /* ≥4.5:1 on white & green-bg */
 }
 
 :root {

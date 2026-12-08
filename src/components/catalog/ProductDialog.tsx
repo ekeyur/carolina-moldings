@@ -61,7 +61,7 @@ export function ProductDialog({ product, open, onClose }: Props) {
           {/* Info panel */}
           <div className="p-6 md:p-8 flex flex-col gap-5 md:overflow-y-auto md:max-h-[85vh]">
             <DialogHeader className="gap-2">
-              <p className="font-mono-brand text-carolina text-xs font-semibold tracking-widest uppercase">
+              <p className="font-mono-brand text-carolina-ink text-xs font-semibold tracking-widest uppercase">
                 {product.brand || product.cat}
               </p>
               <DialogTitle className="font-heading font-bold text-navy text-2xl leading-tight">

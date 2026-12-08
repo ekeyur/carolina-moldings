@@ -89,7 +89,7 @@ export default function FaqPage() {
           <p className="text-white/60 text-base leading-relaxed max-w-2xl">
             Common questions about our index covers, Snap Seal™ security system,
             meter screws, materials, and how to order. Still stuck?{" "}
-            <Link href="/contact" className="text-carolina hover:underline">
+            <Link href="/contact" className="text-carolina underline underline-offset-2">
               Talk to a real person
             </Link>
             .

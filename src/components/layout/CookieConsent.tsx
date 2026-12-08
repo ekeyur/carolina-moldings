@@ -75,7 +75,7 @@ export function CookieConsent() {
               With your permission, we&rsquo;d also like to use cookieless,
               privacy-friendly analytics to understand which pages are useful.
               We never use advertising or cross-site tracking.{" "}
-              <Link href="/cookies" className="text-carolina hover:underline">
+              <Link href="/cookies" className="text-carolina-ink underline underline-offset-2">
                 Cookie Policy
               </Link>
             </p>

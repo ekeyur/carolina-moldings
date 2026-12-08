@@ -37,9 +37,9 @@ export function Footer() {
 
           {/* Products */}
           <div>
-            <h3 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
+            <h2 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
               Products
-            </h3>
+            </h2>
             <ul className="space-y-2 text-sm text-white/60">
               {[
                 { href: "/catalog/category/tamper", label: "Security System" },
@@ -62,9 +62,9 @@ export function Footer() {
 
           {/* Company */}
           <div>
-            <h3 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
+            <h2 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
               Company
-            </h3>
+            </h2>
             <ul className="space-y-2 text-sm text-white/60">
               {[
                 { href: "/about", label: "About Us" },
@@ -86,9 +86,9 @@ export function Footer() {
 
           {/* Get in Touch */}
           <div>
-            <h3 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
+            <h2 className="font-heading font-bold text-white text-sm mb-4 tracking-wide uppercase">
               Get in Touch
-            </h3>
+            </h2>
             <ul className="space-y-2 text-sm text-white/60">
               <li className="leading-snug">
                 3600 Woodpark Blvd, Suite A<br />

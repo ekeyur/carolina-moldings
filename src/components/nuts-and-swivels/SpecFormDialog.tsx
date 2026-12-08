@@ -95,7 +95,7 @@ export function SpecFormDialog({ family, open, onClose }: Props) {
             />
           </div>
           <div className="flex-1 min-w-0">
-            <p className="font-mono-brand text-carolina text-[10px] font-semibold tracking-[0.16em] uppercase mb-0.5">
+            <p className="font-mono-brand text-carolina-ink text-[10px] font-semibold tracking-[0.16em] uppercase mb-0.5">
               Nuts &amp; Swivels · Custom
             </p>
             <h2 className="font-heading font-bold text-navy text-lg leading-tight">

@@ -409,7 +409,7 @@ function MeterBarControls({
 function PartNumberBox({ partNo, specLine }: { partNo: string; specLine: string }) {
   return (
     <div className="bg-navy rounded-lg px-4 py-3">
-      <p className="font-mono-brand text-carolina text-[10px] tracking-[0.14em] uppercase mb-1.5">
+      <p className="font-mono-brand text-carolina-ink text-[10px] tracking-[0.14em] uppercase mb-1.5">
         Your Part Number
       </p>
       <p className="font-mono-brand font-bold text-white text-[1.375rem] leading-none">
@@ -480,7 +480,7 @@ export function ConfiguratorDialog({ family, open, onClose }: Props) {
               />
             </div>
             <div className="flex-1 min-w-0">
-              <p className="font-mono-brand text-carolina text-[10px] font-semibold tracking-[0.16em] uppercase mb-0.5">
+              <p className="font-mono-brand text-carolina-ink text-[10px] font-semibold tracking-[0.16em] uppercase mb-0.5">
                 Nuts &amp; Swivels
               </p>
               <h2 className="font-heading font-bold text-navy text-lg leading-tight">
@@ -541,7 +541,7 @@ export function ConfiguratorDialog({ family, open, onClose }: Props) {
                 />
               </div>
               <div>
-                <p className="font-mono-brand text-carolina text-[10px] font-semibold tracking-[0.16em] uppercase mb-1">
+                <p className="font-mono-brand text-carolina-ink text-[10px] font-semibold tracking-[0.16em] uppercase mb-1">
                   Nuts &amp; Swivels
                 </p>
                 <h2 className="font-heading font-bold text-navy text-lg leading-tight mb-1.5">

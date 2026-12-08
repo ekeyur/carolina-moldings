@@ -134,7 +134,7 @@ export function ImageCarousel({
             <ChevronRight className="h-4 w-4" />
           </button>
 
-          <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center rounded-full bg-white/85 px-1 py-0.5">
+          <div className="absolute bottom-1.5 left-1/2 -translate-x-1/2 flex items-center rounded-full bg-white/85 px-0.5">
             {images.map((src, i) => (
               <button
                 key={src}
@@ -142,7 +142,7 @@ export function ImageCarousel({
                 onClick={control(() => goTo(i))}
                 aria-label={`Show photo ${i + 1} of ${count}`}
                 aria-current={i === index}
-                className="p-1 cursor-pointer"
+                className="flex h-6 min-w-6 items-center justify-center cursor-pointer"
               >
                 <span
                   className={`block h-1.5 rounded-full transition-all ${

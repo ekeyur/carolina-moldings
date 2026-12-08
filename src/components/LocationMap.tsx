@@ -57,7 +57,7 @@ export default function LocationMap() {
           subdomains="abcd"
           maxZoom={20}
         />
-        <Marker position={[LAT, LON]} icon={pin}>
+        <Marker position={[LAT, LON]} icon={pin} title="Carolina Moldings, Inc. location" alt="Carolina Moldings, Inc. map pin">
           <Popup>
             <span className="font-semibold">Carolina Moldings, Inc.</span>
             <br />

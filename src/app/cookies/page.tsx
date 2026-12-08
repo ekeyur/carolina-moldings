@@ -92,7 +92,7 @@ export default function CookiePolicyPage() {
                 Analytics stays off unless you accept. You can change your
                 choice at any time with the round cookie button in the
                 bottom-left corner, or here:{" "}
-                <CookieSettingsButton className="text-carolina hover:underline cursor-pointer" />
+                <CookieSettingsButton className="text-carolina-ink underline underline-offset-2 cursor-pointer" />
                 . You can also clear or block site data in your browser
                 settings.
               </p>
@@ -115,7 +115,7 @@ export default function CookiePolicyPage() {
                 <br />
                 <a
                   href={`mailto:${SITE_EMAIL}`}
-                  className="text-carolina hover:underline"
+                  className="text-carolina-ink underline underline-offset-2"
                 >
                   {SITE_EMAIL}
                 </a>

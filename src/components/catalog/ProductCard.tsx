@@ -80,7 +80,7 @@ export function ProductCard({ product, onOpen, priority }: Props) {
 
         {/* Screws needed */}
         {screwPartNos && screwPartNos.length > 0 && (
-          <p className="text-carolina text-[11px] leading-snug font-medium">
+          <p className="text-carolina-ink text-[11px] leading-snug font-medium">
             Screws: {screwPartNos.join(", ")}
           </p>
         )}

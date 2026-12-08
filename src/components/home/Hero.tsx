@@ -82,6 +82,7 @@ export function Hero() {
                 sizes="(max-width: 640px) 192px, 240px"
                 className="object-contain drop-shadow-2xl"
                 priority
+                fetchPriority="high"
               />
             </div>
             <span className="font-mono-brand text-slate-500 text-[10px] tracking-widest uppercase">

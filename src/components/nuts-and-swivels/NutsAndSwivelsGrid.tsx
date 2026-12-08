@@ -108,14 +108,14 @@ export function NutsAndSwivelsGrid({ families }: Props) {
 
                 <div className="p-5 flex flex-col gap-3 flex-1">
                   {/* Category tag */}
-                  <span className="font-mono-brand text-carolina text-[10px] font-semibold tracking-[0.16em] uppercase">
+                  <span className="font-mono-brand text-carolina-ink text-[10px] font-semibold tracking-[0.16em] uppercase">
                     {catName}
                   </span>
 
                   {/* Name */}
-                  <h3 className="font-heading font-bold text-navy text-lg leading-tight">
+                  <h2 className="font-heading font-bold text-navy text-lg leading-tight">
                     {family.name}
-                  </h3>
+                  </h2>
 
                   {/* Blurb */}
                   <p className="text-slate-600 text-sm leading-relaxed">

@@ -39,6 +39,7 @@ export function ZoomImage({ src, alt, sizes, priority, zoom = 2 }: Props) {
         fill
         sizes={sizes}
         priority={priority}
+        fetchPriority={priority ? "high" : undefined}
         className="object-contain p-2 transition-transform duration-200 ease-out"
         style={{
           transformOrigin: origin ?? "center",

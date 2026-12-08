@@ -81,8 +81,8 @@ function CatalogPill({
       className={cn(
         "inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold transition-colors",
         active
-          ? "bg-carolina text-white"
-          : "bg-carolina/12 text-carolina-ink ring-1 ring-carolina/30 hover:bg-carolina hover:text-white motion-safe:animate-nudge hover:animate-none",
+          ? "bg-carolina-ink text-white"
+          : "bg-carolina/12 text-carolina-ink ring-1 ring-carolina/30 hover:bg-carolina-ink hover:text-white motion-safe:animate-nudge hover:animate-none",
         className,
       )}
     >
@@ -139,7 +139,7 @@ export function Header() {
           {/* On phones the nav lives in the menu sheet; keep Catalog visible. */}
           <MobileCatalogPill />
           <Button
-            render={<Link href="/quote" />}
+            render={<Link href="/quote" aria-label={count > 0 ? `Quote list (${count} items)` : "Quote list"} />}
             nativeButton={false}
             className="bg-brand-red hover:bg-red-700 text-white text-sm font-semibold rounded-[3px] gap-2 relative"
           >

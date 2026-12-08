@@ -239,7 +239,7 @@ export default function Itron100gDataloggingPage() {
       <section className="border-t border-line bg-surface-2 py-14">
         <div className="max-w-310 mx-auto px-6">
           <Faq items={faqs} heading="Itron 100G datalogging — FAQ" />
-          <p className="text-slate-400 text-xs mt-8 max-w-3xl">
+          <p className="text-slate-500 text-xs mt-8 max-w-3xl">
             Itron and ERT are trademarks of Itron, Inc. Carolina Moldings is not
             affiliated with Itron; names are used only to identify compatible
             meters and endpoints.
