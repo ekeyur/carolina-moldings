@@ -39,7 +39,7 @@
   "products": [
     {
       "id": "a101",
-      "name": "A-101 Index Cover for American AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters",
+      "name": "A-101 Index Cover for American Residential AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters",
       "partNo": "A-101",
       "altPartNos": [
         "39865W052",
@@ -70,7 +70,7 @@
     },
     {
       "id": "a101os",
-      "name": "A-101 Old Style Index Cover",
+      "name": "A-101 American Residential Old Style Index Cover",
       "partNo": "A-101 OS",
       "cat": "index",
       "altPartNos": [
@@ -93,7 +93,7 @@
     },
     {
       "id": "a103",
-      "name": "A-103 Index Cover",
+      "name": "A-103 American Commercial Index Cover",
       "partNo": "A-103",
       "cat": "index",
       "brand": "American / Honeywell",
