@@ -146,7 +146,7 @@
       "tamperCompatible": false,
       "bullets": ["Incompatible with Snap Seal security plugs"],
       "desc": "Open-style A-103 index cover for American 35B–500B and AL-800–AL5000 meters. Optional Sure Seal preapplied gasket.",
-      "images": ["/products/a103os.png"]
+      "images": ["/products/a103.webp", "/products/a103-1.webp"]
     },
     {
       "id": "a100g",
