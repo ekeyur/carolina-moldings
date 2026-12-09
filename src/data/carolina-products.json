@@ -61,7 +61,7 @@
         "Accepts 2 #1 Snap Seal security plugs (sold separately)",
         "Security System Kit available"
       ],
-      "desc": "Index cover for American / Honeywell AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters. Comes with or without the Sure Seal preapplied gasket.",
+      "desc": "Index cover for American / Honeywell AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters. Comes with or without the Sure Seal Gasket preapplied.",
       "images": [
         "/products/a101.webp",
         "/products/a101-1.webp",
@@ -291,7 +291,7 @@
       "ph": "SNAP SEAL",
       "material": "High-impact polymer",
       "pack": "1000 / Bag",
-      "fits": "A-101, A-103, R-103, M-110, N-108",
+      "fits": "A-101, A-101-OS, A-103, R-103, M-110, N-108",
       "desc": "The original red-plug security seal that set the industry standard. Fits index covers A-101, A-103, W-175, R-103, R-109, S-104–S-107, M-110, N-108 and Cup #1 / Cup #8. Snaps on and cannot be removed without visibly breaking.",
       "images": ["/products/ss1.webp", "/products/ss1-1.webp"]
     },
@@ -645,13 +645,13 @@
     },
     {
       "id": "s36",
-      "name": "36-S Index Screw",
+      "name": "36-S Index Screw for American Residential Index",
       "partNo": "36-S",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
       "pack": "Bulk",
-      "fits": "American AL-175 / 250 index",
+      "fits": "A-101, A-101-OS",
       "spec": "8-32 x 3/16 round head",
       "desc": "8-32 x 3/16 round-head screw for the American AL-175 / 250 index.",
       "images": []

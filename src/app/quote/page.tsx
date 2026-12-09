@@ -12,7 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { useQuote } from "@/context/QuoteContext";
-import { getSuggestedScrews } from "@/data/screw-compatibility";
+import { getSuggestedAccessories } from "@/data/screw-compatibility";
 import { getCaseQty } from "@/lib/case-qty";
 import catalogData from "@/data/carolina-products.json";
 import type { CatalogData } from "@/types/product";
@@ -44,7 +44,7 @@ export default function QuotePage() {
 
   const carolinaItems = items.filter((i) => i.supplier === "carolina");
   const nutsAndSwivelsItems = items.filter((i) => i.supplier === "nuts-and-swivels");
-  const suggestedScrews = getSuggestedScrews(
+  const suggestedAccessories = getSuggestedAccessories(
     items.map((i) => i.id),
     allProducts,
   );
@@ -208,14 +208,14 @@ export default function QuotePage() {
             </div>
           )}
 
-          {/* Recommended screws upsell */}
-          {suggestedScrews.length > 0 && (
+          {/* Recommended screws & seals upsell */}
+          {suggestedAccessories.length > 0 && (
             <div className="px-5 py-4 border-t border-line bg-surface">
               <p className="font-mono-brand text-slate-400 text-[11px] tracking-widest uppercase font-medium mb-3">
                 You might also need
               </p>
               <div className="space-y-2">
-                {suggestedScrews.map((screw) => (
+                {suggestedAccessories.map((screw) => (
                   <div
                     key={screw.id}
                     className="flex items-center gap-3 rounded-[3px] border border-line bg-white px-3 py-2"

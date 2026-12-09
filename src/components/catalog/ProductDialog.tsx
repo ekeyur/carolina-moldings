@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { useQuote } from "@/context/QuoteContext";
-import { getRecommendedScrews } from "@/data/screw-compatibility";
+import { getRecommendedAccessories } from "@/data/screw-compatibility";
 import catalogData from "@/data/carolina-products.json";
 import type { CatalogData, Product } from "@/types/product";
 
@@ -31,7 +31,7 @@ export function ProductDialog({ product, open, onClose }: Props) {
   if (!product) return null;
 
   const inQuote = isInQuote(product.id);
-  const recommendedScrews = getRecommendedScrews(product.id, allProducts);
+  const recommendedAccessories = getRecommendedAccessories(product.id, allProducts);
 
   const handleAdd = () => {
     add({
@@ -150,14 +150,14 @@ export function ProductDialog({ product, open, onClose }: Props) {
               </div>
             )}
 
-            {/* Recommended screws upsell */}
-            {recommendedScrews.length > 0 && (
+            {/* Recommended screws & seals upsell */}
+            {recommendedAccessories.length > 0 && (
               <div className="border-t border-line pt-5">
                 <p className="font-mono-brand text-slate-400 text-[11px] tracking-widest uppercase font-medium mb-3">
-                  Screws for this cover
+                  Screws &amp; seals for this part
                 </p>
                 <div className="space-y-2">
-                  {recommendedScrews.map((screw) => (
+                  {recommendedAccessories.map((screw) => (
                     <RecommendedScrewRow key={screw.id} screw={screw} />
                   ))}
                 </div>
