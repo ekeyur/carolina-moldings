@@ -14,8 +14,8 @@ export function MeterPartsIndex() {
         </h2>
         <p className="text-slate-600 text-[15px] leading-relaxed max-w-3xl mb-10">
           Carolina Moldings molds and stocks a full line of gas meter parts in
-          Charlotte, North Carolina: replacement <strong>index covers</strong>{" "}
-          (also called index boxes), the <strong>Snap Seal™ security system</strong>{" "}
+          Charlotte, North Carolina: replacement <strong>gas meter covers</strong>{" "}
+          (index covers, also called index boxes), the <strong>Snap Seal™ security system</strong>{" "}
           of security seals and plugs, <strong>meter screws</strong> in brass and
           stainless, snap-on <strong>paint covers</strong>, and shop supplies
           like gaskets, caps, and connection plugs. Everything is made in the USA
@@ -29,6 +29,18 @@ export function MeterPartsIndex() {
               By meter line
             </h3>
             <ul className="space-y-4">
+              <li>
+                <Link
+                  href="/gas-meter-covers"
+                  className="group inline-flex items-center gap-1.5 font-heading font-bold text-navy hover:text-carolina transition-colors"
+                >
+                  <span>Gas meter covers — which cover fits my meter?</span>
+                  <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
+                </Link>
+                <p className="text-slate-500 text-sm mt-1">
+                  Every cover we make, matched to meter models, seals and screws.
+                </p>
+              </li>
               {METER_BRANDS.map((b) => (
                 <li key={b.slug}>
                   <Link

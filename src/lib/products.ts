@@ -47,6 +47,8 @@ export type MeterBrand = {
   name: string;
   /** Meter models this line covers, for copy + meta. */
   models: string;
+  /** Lead paragraph for the brand page — a direct, quotable answer. */
+  intro: string;
   /** Matches the brand anywhere in a product's fits / name / desc. */
   match: RegExp;
 };
@@ -57,18 +59,24 @@ export const METER_BRANDS: MeterBrand[] = [
     name: "American / Honeywell",
     models:
       "American AL-175, AL-425, AL-800, 35B–500B, and Honeywell 40G / 100G",
+    intro:
+      "Carolina Moldings makes replacement gas meter covers for American / Honeywell meters: the A-101 for residential AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters, the A-103 for commercial 35B–500B and AL-800–AL5000 meters, the A-103-CC with base plate, and the 100G-A for meters fitted with an Itron 100G ERT. Matching security seals, security cups, screws and paint covers are molded alongside them in Charlotte, North Carolina.",
     match: /american|honeywell|\bAL[-\s]?\d|\b35B\b|\b500B\b/i,
   },
   {
     slug: "rockwell-xylem",
     name: "Rockwell / Xylem",
     models: "Rockwell / Xylem 150, 415, R-750–R5000, and 40G / 100G",
+    intro:
+      "Carolina Moldings makes replacement gas meter covers for Rockwell / Xylem (Sensus) meters: the R-103 for Rockwell 150 and 415 short-screw meters, the R-105 for commercial R-415 and 750–3000 meters, and the 100G-R for meters fitted with an Itron 100G ERT. Matching security seals, security cups, screws and paint covers are molded alongside them in Charlotte, North Carolina.",
     match: /rockwell|xylem|\bR[-\s]?\d/i,
   },
   {
     slug: "sprague-itron",
     name: "Sprague / Itron",
     models: "Sprague 175–400 and Itron 40G / 100G endpoints",
+    intro:
+      "Carolina Moldings makes replacement gas meter covers for Sprague / Itron meters: the S-105 for Sprague 175–400 slant-face meters and the 100G-I for Sprague meters fitted with an Itron 100G ERT. Matching security seals, security cups and screws are molded alongside them in Charlotte, North Carolina.",
     match: /sprague|itron/i,
   },
 ];
@@ -107,10 +115,11 @@ export type CategorySeo = {
 
 export const CATEGORY_SEO: Record<string, CategorySeo> = {
   index: {
-    title: "Gas Meter Index Covers & Index Boxes",
+    title: "Gas Meter Covers — Index Covers & Index Boxes",
     intro:
-      "Replacement index covers — also called index boxes — for American / Honeywell, Rockwell / Xylem, Sprague and Itron gas meters. Molded in UV-stable polycarbonate in the USA, available bare or with a pre-applied Sure Seal™ gasket, and ready for Snap Seal™ security plugs.",
+      "Replacement gas meter covers — also called index covers or index boxes — for American / Honeywell, Rockwell / Xylem, Sprague and Itron gas meters. Molded in UV-stable polycarbonate in the USA, available bare or with a pre-applied Sure Seal™ gasket, and ready for Snap Seal™ security plugs.",
     keywords: [
+      "gas meter covers",
       "gas meter index covers",
       "meter index box",
       "index box cover",

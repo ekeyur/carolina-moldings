@@ -11,9 +11,9 @@ import type { CatalogData } from "@/types/product";
 const data = catalogData as CatalogData;
 
 export const metadata: Metadata = pageMetadata({
-  title: "Gas Meter Index Covers, Security Seals & Meter Screws",
+  title: "Gas Meter Covers, Index Covers, Security Seals & Meter Screws",
   description:
-    "Gas meter parts made in the USA — index covers (index boxes) for American/Honeywell, Rockwell/Xylem and Sprague/Itron meters, Snap Seal™ security plugs, meter screws, and paint covers. Build a quote online.",
+    "Gas meter covers and parts made in the USA — index covers (index boxes) for American/Honeywell, Rockwell/Xylem and Sprague/Itron meters, Snap Seal™ security plugs, meter screws, and paint covers. Build a quote online.",
   path: "/catalog",
 });
 
@@ -43,7 +43,7 @@ export default async function CatalogPage({
             Product Catalog
           </p>
           <h1 className="font-heading font-extrabold text-white text-3xl">
-            Gas Meter Index Covers, Security Seals &amp; Meter Parts
+            Gas Meter Covers, Security Seals &amp; Meter Parts
           </h1>
           <p className="text-white/60 mt-2 text-sm max-w-2xl leading-relaxed">
             All parts made in the USA — index covers (index boxes) for American

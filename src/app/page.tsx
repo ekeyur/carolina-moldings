@@ -9,9 +9,9 @@ import { CustomCTABand } from "@/components/home/CustomCTABand";
 
 export const metadata: Metadata = pageMetadata({
   title:
-    "Carolina Moldings — Gas Meter Index Covers, Security Seals & Meter Parts",
+    "Carolina Moldings — Gas Meter Covers, Index Covers & Security Seals",
   description:
-    "U.S.-made gas meter index covers for American, Rockwell and Itron meters, plus Snap Seal™ security seals and meter screws. Family owned since 1975.",
+    "U.S.-made gas meter covers (index covers) for American, Rockwell, Sprague and Itron meters, plus Snap Seal™ security seals and meter screws. Family owned since 1975.",
   path: "/",
   absoluteTitle: true,
 });

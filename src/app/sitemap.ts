@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { path: "/", priority: 1 },
     { path: "/catalog", priority: 0.9 },
+    { path: "/gas-meter-covers", priority: 0.9 },
     { path: "/itron-ert-covers", priority: 0.9 },
     { path: "/itron-100g-datalogging", priority: 0.9 },
     { path: "/nuts-and-swivels", priority: 0.8 },

@@ -42,7 +42,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 const TITLE =
-  "Carolina Moldings, Inc. — Gas Meter Index Covers & Security Seals";
+  "Carolina Moldings, Inc. — Gas Meter Covers & Security Seals";
 const DESCRIPTION =
   "Family-owned U.S. manufacturer of gas meter index covers, Snap Seal™ security systems, meter screws, paint covers, and gas fittings. Same or next-day shipping since 1975.";
 
@@ -55,6 +55,8 @@ export const metadata: Metadata = {
   description: DESCRIPTION,
   applicationName: SITE_NAME,
   keywords: [
+    "gas meter covers",
+    "gas meter cover",
     "gas meter index covers",
     "meter index covers",
     "gas meter parts",

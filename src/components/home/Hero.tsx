@@ -23,10 +23,10 @@ export function Hero() {
             </span>
           </div>
           <h1 className="font-heading text-navy leading-[1.05] md:leading-[1.02] tracking-[-0.02em] mb-6 text-[clamp(1.875rem,7vw,3.625rem)] font-extrabold text-balance">
-            Gas Meter Index Covers &amp; Security Seals,{" "}
+            Gas Meter Covers &amp; Security Seals
           </h1>
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed mb-4">
-            U.S. manufacturer of gas meter index covers, Snap Seal™ security
+            U.S. manufacturer of gas meter index covers (index boxes), Snap Seal™ security
             systems, meter screws, paint covers, and gas fittings — with same or
             next-day shipping.
           </p>

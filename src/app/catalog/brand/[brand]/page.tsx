@@ -9,33 +9,70 @@ import { Faq, type FaqItem } from "@/components/seo/Faq";
 import { ProductLinkGrid } from "@/components/catalog/ProductLinkGrid";
 import {
   METER_BRANDS,
+  categories,
   getMeterBrand,
   productSlug,
   productsForBrand,
   type MeterBrand,
 } from "@/lib/products";
+import { CoverFitTable } from "@/components/catalog/CoverFitTable";
+import { sealCompatibility } from "@/data/screw-compatibility";
 import type { Product } from "@/types/product";
 import { SITE_URL } from "@/lib/site";
+import { formatFits } from "@/lib/slug";
 
 function brandFaqs(brand: MeterBrand, items: Product[]): FaqItem[] {
-  const covers = items.filter((p) => p.cat === "index").map((p) => p.partNo);
+  const covers = brandCovers(brand, items);
+  const fitList = covers
+    .filter((p) => p.fits && p.tamperCompatible !== false)
+    .map((p) => `the ${p.partNo} fits ${formatFits(p.fits!)}`);
+  const sealList = covers
+    .filter((p) => sealCompatibility[p.id])
+    .map((p) => `the ${p.partNo} takes ${sealCompatibility[p.id].join(" / ")}`);
+  const osCovers = covers
+    .filter((p) => p.tamperCompatible === false)
+    .map((p) => p.partNo);
+
   return [
     {
-      q: `Which index covers fit ${brand.name} meters?`,
-      a:
-        `Carolina Moldings makes ${items.length} parts for ${brand.models}` +
-        (covers.length ? `, including index covers ${covers.join(", ")}` : "") +
-        `. Every part is molded from UV-stable polycarbonate in the USA and is a direct replacement for the OEM part.`,
+      q: `Which gas meter cover fits my ${brand.name} meter?`,
+      a: fitList.length
+        ? `For ${brand.name} meters, ${fitList.join("; ")}. Every cover is a direct replacement molded from UV-stable polycarbonate in the USA.`
+        : `Carolina Moldings makes ${items.length} parts for ${brand.models}, molded in the USA as direct replacements for the OEM parts.`,
     },
+    ...(sealList.length
+      ? [
+          {
+            q: `What security seal goes with ${brand.name} index covers?`,
+            a:
+              `Match the seal to the cover: ${sealList.join("; ")}.` +
+              (osCovers.length
+                ? ` The old-style ${osCovers.join(" and ")} ${osCovers.length > 1 ? "covers do" : "cover does"} not take security seals.`
+                : ""),
+          },
+        ]
+      : []),
     {
-      q: `Are ${brand.name} index covers also called index boxes?`,
-      a: `Yes — “index cover” and “index box” are the same part. Our ${brand.name} covers install on the original meter with no modification, come bare or with a pre-applied Sure Seal™ gasket, and accept Snap Seal™ tamper plugs.`,
+      q: `Are ${brand.name} gas meter covers the same as index covers or index boxes?`,
+      a: `Yes — “gas meter cover,” “index cover” and “index box” all mean the same part. Our ${brand.name} covers install on the original meter with no modification and come bare or with a pre-applied Sure Seal™ gasket.`,
     },
     {
       q: `How do I get pricing and lead time for ${brand.name} parts?`,
       a: `Add the parts to your quote list and submit it — we reply with pricing, usually within one business day. Most stocked ${brand.name} items ship the same or next business day.`,
     },
   ];
+}
+
+/** Short section headings on the brand page, by catalog category. */
+const SECTION_NAMES: Record<string, string> = {
+  tamper: "Security seals, cups & kits",
+  screws: "Meter screws",
+  paint: "Paint covers",
+  misc: "Other parts",
+};
+
+function brandCovers(brand: MeterBrand, items: Product[]): Product[] {
+  return items.filter((p) => p.cat === "index" && p.brand === brand.name);
 }
 
 export const dynamicParams = false;
@@ -54,8 +91,8 @@ export async function generateMetadata({
   if (!brand) return {};
 
   const count = productsForBrand(brand).length;
-  const title = `${brand.name} Gas Meter Index Covers, Screws & Security Seals`;
-  const description = `${count} made-in-USA parts for ${brand.models} — index covers (index boxes), Snap Seal™ security seals, meter screws, and paint covers. Ships same or next day.`;
+  const title = `${brand.name} Gas Meter Covers, Index Covers & Security Seals`;
+  const description = `${count} made-in-USA parts for ${brand.models} — gas meter covers (index boxes), Snap Seal™ security seals, meter screws, and paint covers. Ships same or next day.`;
 
   return pageMetadata({
     title,
@@ -74,6 +111,7 @@ export default async function BrandPage({
   if (!brand) notFound();
 
   const items = productsForBrand(brand);
+  const covers = brandCovers(brand, items);
 
   return (
     <>
@@ -119,12 +157,11 @@ export default async function BrandPage({
             <span className="text-white/80">{brand.name}</span>
           </nav>
           <h1 className="font-heading font-extrabold text-white text-2xl sm:text-3xl">
-            {brand.name} Gas Meter Index Covers &amp; Parts
+            {`${brand.name} Gas Meter Covers & Parts`}
           </h1>
-          <p className="text-white/60 mt-2 text-sm max-w-2xl leading-relaxed">
-            {items.length} parts for {brand.models}. Index covers (index boxes),
-            Snap Seal™ security seals, meter screws, and paint covers — molded
-            in the USA and shipped same or next day.
+          {/* Direct, quotable answer first — this is the passage search and AI summaries lift. */}
+          <p className="text-white/70 mt-3 text-[15px] max-w-3xl leading-relaxed">
+            {brand.intro}
           </p>
         </div>
       </div>
@@ -145,6 +182,12 @@ export default async function BrandPage({
             </Link>
           ))}
           <Link
+            href="/gas-meter-covers"
+            className="rounded-[3px] border border-line bg-white px-3 py-1 font-semibold text-ink hover:bg-surface"
+          >
+            All gas meter covers
+          </Link>
+          <Link
             href="/catalog"
             className="rounded-[3px] border border-line bg-white px-3 py-1 font-semibold text-ink hover:bg-surface"
           >
@@ -153,8 +196,38 @@ export default async function BrandPage({
         </div>
       </div>
 
-      <div className="max-w-310 mx-auto px-6 py-10">
-        <ProductLinkGrid products={items} />
+      <div className="max-w-310 mx-auto px-6 py-10 space-y-12">
+        {covers.length > 0 && (
+          <section>
+            <h2 className="font-heading font-bold text-navy text-xl mb-2">
+              Which {brand.name} cover fits my meter?
+            </h2>
+            <p className="text-slate-600 text-sm mb-4 max-w-3xl">
+              Match the meter model on the nameplate, then add the seal and
+              screws listed for that cover.
+            </p>
+            <CoverFitTable covers={covers} showBrand={false} />
+          </section>
+        )}
+
+        {[...categories]
+          .sort((a, b) => Number(b.id === "index") - Number(a.id === "index"))
+          .map((c) => {
+            const group = items.filter((p) => p.cat === c.id);
+            if (group.length === 0) return null;
+            const heading =
+              c.id === "index"
+                ? `${brand.name} gas meter covers`
+                : `${SECTION_NAMES[c.id] ?? c.name} for ${brand.name} meters`;
+            return (
+              <section key={c.id}>
+                <h2 className="font-heading font-bold text-navy text-xl mb-5">
+                  {heading}
+                </h2>
+                <ProductLinkGrid products={group} />
+              </section>
+            );
+          })}
       </div>
 
       <section className="border-t border-line bg-surface-2 py-14">
