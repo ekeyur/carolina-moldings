@@ -332,7 +332,7 @@
       "pack": "As needed",
       "fits": "AHH / ABP / RHH Cup #3 bushings",
       "desc": "Commercial Snap Seal that seats in AHH, ABP and RHH Cup #3 bushings — protects hand-hole and baseplate screws on commercial American and Rockwell meters.",
-      "images": ["/products/ss3.png"]
+      "images": ["/products/ss3.webp", "/products/ss3-1.webp"]
     },
     {
       "id": "tophat",
@@ -347,11 +347,11 @@
       "pack": "1000 / Bag & 20 / Bag",
       "fits": "American covers, cups, top castings; Itron ERT",
       "desc": "Tophat Security Seal for American Meter index covers, cups and meter top castings. Tamper seals used with Itron gas ERT and telemetry modules.",
-      "images": ["/products/tophat.png"]
+      "images": ["/products/tophat.webp", "/products/tophat-1.webp"]
     },
     {
       "id": "tsplug",
-      "name": "TS Plug",
+      "name": "TS Plug - Red",
       "partNo": "TS Plug",
       "seoTitle": "TS Plug Security Seal for Rockwell Gas Meter Covers & Cups",
       "altPartNos": ["410-0287-02, 410-0287-03"],
@@ -362,6 +362,40 @@
       "fits": "Rockwell covers, cups, top castings",
       "desc": "Security Seal for Rockwell Meter index covers, cups and meter top castings.",
       "images": ["/products/tsplug.png"]
+    },
+    {
+      "id": "tsplugblue",
+      "name": "TS Plug - Carolina Blue",
+      "partNo": "TS Plug Carolina Blue",
+      "seoTitle": "TS Plug Carolina Blue Security Seal for Rockwell Gas Meter Covers & Cups",
+      "altPartNos": ["410-0287-02, 410-0287-03"],
+      "cat": "tamper",
+      "ph": "SECURITY SEAL",
+      "material": "Molded polymer",
+      "pack": "1000 / Bag & 20 / Bag",
+      "fits": "Rockwell covers, cups, top castings",
+      "desc": "Carolina Blue Security Seal for Rockwell Meter index covers, cups and meter top castings.",
+      "images": ["/products/tsplugblue.webp", "/products/tsplugblue-1.webp"]
+    },
+    {
+      "id": "engravedseals",
+      "name": "Custom Laser-Engraved Security Seals",
+      "altNames": ["Engraved Seals", "Personalized Meter Seals"],
+      "partNo": "Engraved Seals",
+      "seoTitle": "Custom Laser-Engraved Gas Meter Security Seals — Company Name & Year",
+      "seoDescription": "Any Carolina Moldings security seal laser engraved with your company name and year: Snap Seal #1, #2, #3, Tophat and TS Plug. Popular with Canadian utilities.",
+      "cat": "tamper",
+      "ph": "SECURITY SEAL",
+      "material": "Molded polymer, laser engraved",
+      "fits": "Snap Seal #1, Snap Seal #2, Snap Seal #3, Tophat, TS Plug",
+      "bullets": [
+        "Any seal we sell can be laser engraved",
+        "Your company name, initials or logo text plus the year",
+        "Popular with Canadian customers",
+        "Available in any seal color we offer"
+      ],
+      "desc": "We can laser engrave any of the security seals shown on our website with your company name and the year. Engraving identifies your seals at a glance and makes it easy to tell which year a meter was sealed. This is especially popular with our Canadian customers. Contact us with the seal, color and text you need.",
+      "images": ["/products/engravedseals.webp"]
     },
     {
       "id": "cup1",
@@ -598,7 +632,7 @@
     },
     {
       "id": "s30",
-      "name": "30-S Index Cover Screw",
+      "name": "30-S Combo Head Index Cover Screw",
       "altNames": ["Combo Head Screw for Index Box"],
       "partNo": "30-S",
       "altPartNos": ["10347P174", "10347P143"],
@@ -609,7 +643,7 @@
       "fits": "A-101, A-101-OS",
       "spec": "1/4-20 x 5/8 fillister head",
       "desc": "1/4-20 x 5/8 fillister-head index cover screw for American A-101 and A-101-OS covers.",
-      "images": []
+      "images": ["/products/s30-2.webp", "/products/s30-1.webp"]
     },
     {
       "id": "s31",
@@ -622,7 +656,7 @@
       "fits": "Cup #2",
       "spec": "1/4-20 x 3/4 pan head",
       "desc": "1/4-20 x 3/4 pan-head screw for Cup #2.",
-      "images": []
+      "images": ["/products/s31.webp", "/products/s31-1.webp"]
     },
     {
       "id": "s32",
@@ -635,7 +669,7 @@
       "fits": "A-103, A-103-OS",
       "spec": "12-24 x 1/2 fillister head",
       "desc": "12-24 x 1/2 fillister-head index cover screw for American A-103 and A-103-OS covers.",
-      "images": []
+      "images": ["/products/s32.webp", "/products/s32-1.webp"]
     },
     {
       "id": "s33",
@@ -648,7 +682,20 @@
       "fits": "Back of A-103 / A-103-OS, Cup #8",
       "spec": "8-32 x 5/8 binder head",
       "desc": "8-32 x 5/8 binder-head index mounting screw for the back of A-103 / A-103-OS covers and Cup #8.",
-      "images": []
+      "images": ["/products/s33.webp", "/products/s33-1.webp"]
+    },
+    {
+      "id": "s33sp",
+      "name": "33-SP Plastite Index Mounting Screw",
+      "partNo": "33-SP",
+      "cat": "screws",
+      "ph": "METER SCREW",
+      "material": "Plated steel",
+      "pack": "Bulk",
+      "fits": "Back of A-103 / A-103-OS, Cup #8 (plastic index)",
+      "spec": "#8 x 5/8 plastite Phillips head",
+      "desc": "#8 x 5/8 plastite (thread-forming) Phillips-head index mounting screw for the back of A-103 / A-103-OS covers and Cup #8. Use 33-SP for plastic indexes; use 33-S for brass indexes.",
+      "images": ["/products/s33sp.webp", "/products/s33sp-1.webp"]
     },
     {
       "id": "s34",
@@ -661,7 +708,7 @@
       "fits": "Cup ABP",
       "spec": "18 x 18 x 1-1/8 fillister head",
       "desc": "18 x 18 x 1-1/8 fillister-head screw for Cup ABP.",
-      "images": []
+      "images": ["/products/s34.webp", "/products/s34-1.webp"]
     },
     {
       "id": "s35",
@@ -674,11 +721,11 @@
       "fits": "Cup AHH",
       "spec": "3/8-16 x 1-1/2 allen head",
       "desc": "3/8 x 1-1/2 allen-head screw for Cup AHH.",
-      "images": []
+      "images": ["/products/s35.webp", "/products/s35-1.webp"]
     },
     {
       "id": "s36",
-      "name": "36-S Index Screw for American Residential Index",
+      "name": "36-S Phillips Index Screw for American Residential Index",
       "partNo": "36-S",
       "cat": "screws",
       "ph": "METER SCREW",
@@ -687,7 +734,7 @@
       "fits": "A-101, A-101-OS",
       "spec": "8-32 x 3/16 round head",
       "desc": "8-32 x 3/16 round-head screw for the American AL-175 / 250 index.",
-      "images": []
+      "images": ["/products/s36.webp", "/products/s36-1.webp"]
     },
     {
       "id": "s37",
@@ -700,7 +747,7 @@
       "fits": "Rockwell combo case",
       "spec": "1/4-20 x 3/4",
       "desc": "1/4-20 x 3/4 Rockwell combo case screw.",
-      "images": []
+      "images": ["/products/s37.webp", "/products/s37-1.webp"]
     },
     {
       "id": "s51",
@@ -713,7 +760,7 @@
       "fits": "R-103, R-103-OS, S-105",
       "spec": "10-24 x 1/2 fillister head",
       "desc": "10-24 x 1/2 fillister-head screw for R-103 / R-103-OS index covers and the Sprague S-105.",
-      "images": []
+      "images": ["/products/s51.webp", "/products/s51-1.webp"]
     },
     {
       "id": "s41",
@@ -726,7 +773,7 @@
       "fits": "R-104, Rockwell ERT index cover",
       "spec": "10-24 x 3/4 fillister head",
       "desc": "10-24 x 3/4 fillister-head screw for R-104 and the Rockwell ERT index cover.",
-      "images": []
+      "images": ["/products/s41.webp", "/products/s41-1.webp"]
     },
     {
       "id": "s42",
@@ -739,7 +786,7 @@
       "fits": "RHH Cup & R-105 index cover",
       "spec": "5/16-18 x 1 allen head",
       "desc": "5/16 x 18 x 1 allen-head screw for the RHH Cup and R-105 index cover.",
-      "images": []
+      "images": ["/products/s42.webp", "/products/s42-1.webp"]
     },
     {
       "id": "s43",
@@ -765,7 +812,7 @@
       "fits": "R-105",
       "spec": "5/16-18 x 1 fillister head",
       "desc": "5/16 x 18 x 1 fillister-head screw for R-105.",
-      "images": []
+      "images": ["/products/s44.webp", "/products/s44-1.webp"]
     },
     {
       "id": "s45",
@@ -778,7 +825,7 @@
       "fits": "Rockwell index",
       "spec": "6-32 x 5/8 fillister head",
       "desc": "6-32 x 5/8 fillister-head screw for the Rockwell index.",
-      "images": []
+      "images": ["/products/s45.webp", "/products/s45-1.webp"]
     },
     {
       "id": "s53",
@@ -804,7 +851,7 @@
       "fits": "S-104",
       "spec": "10-24 x 1 x 5/8 flat head",
       "desc": "10-24 x 1 x 5/8 flat-head screw for the Sprague S-104.",
-      "images": []
+      "images": ["/products/s50.webp", "/products/s50-1.webp"]
     },
     {
       "id": "s52",
@@ -831,7 +878,7 @@
       "fits": "Residential Sprague index",
       "spec": "10-24 x 1/4 pan head",
       "desc": "10-24 x 1/4 pan-head screw for the residential Sprague index.",
-      "images": []
+      "images": ["/products/s54.webp", "/products/s54-1.webp"]
     },
     {
       "id": "cep",
