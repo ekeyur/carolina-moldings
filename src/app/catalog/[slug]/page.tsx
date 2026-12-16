@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { ChevronRight, ShieldCheck } from "lucide-react";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
-import { pageMetadata } from "@/lib/seo";
+import { firstSentence, fitSentences, pageMetadata } from "@/lib/seo";
 import { AddToQuoteButton } from "@/components/catalog/AddToQuoteButton";
 import { ProductGallery } from "@/components/catalog/ProductGallery";
 import {
@@ -21,6 +21,8 @@ import {
 import { formatFits } from "@/lib/slug";
 import { alternatePartNumbers } from "@/lib/part-numbers";
 import { SITE_URL } from "@/lib/site";
+import { productImageAlts } from "@/lib/image-alt";
+import { productOverview } from "@/lib/product-copy";
 
 export const dynamicParams = false;
 
@@ -59,19 +61,21 @@ export async function generateMetadata({
   // drop " | Carolina Moldings" when it would push the title past ~60 chars.
   const absoluteTitle = title.length + " | Carolina Moldings".length > 60;
 
-  // Cross-reference part numbers go early so they survive snippet truncation.
+  // Sentences in priority order; whatever doesn't fit in ~155 chars is
+  // dropped whole, so cross-reference numbers survive and nothing is cut off.
   const description =
     product.seoDescription ??
-    (product.desc ||
-      `${product.name} (${product.partNo})${fits ? `, fits ${fits}` : ""}.`) +
-    (product.altPartNos?.length
-      ? ` Cross-references: ${product.altPartNos.join(", ")}.`
-      : "") +
-    (product.altNames?.length
-      ? ` Also called: ${product.altNames.join(", ")}.`
-      : "") +
-    (cover ? ` Direct replacement index box / index cover.` : "") +
-    ` Made in the USA.`;
+    fitSentences([
+      product.desc
+        ? firstSentence(product.desc)
+        : `${product.name} (${product.partNo})${fits ? `, fits ${fits}` : ""}.`,
+      product.altPartNos?.length &&
+        `Cross-references: ${product.altPartNos.join(", ")}.`,
+      product.altNames?.length &&
+        `Also called: ${product.altNames.join(", ")}.`,
+      cover && `Direct replacement index box.`,
+      `Made in the USA.`,
+    ]);
 
   const brand = primaryBrandFor(product);
   const category = getCategory(product.cat);
@@ -125,6 +129,7 @@ export default async function ProductPage({
   const alts = alternatePartNumbers(product);
   const isErt = ertProducts().some((p) => p.id === product.id);
   const is100gDatalogging = DATALOGGING_100G_PART_IDS.includes(product.id);
+  const overview = productOverview(product, products);
 
   return (
     <>
@@ -227,6 +232,7 @@ export default async function ProductPage({
         <ProductGallery
           images={product.images}
           alt={product.name}
+          alts={productImageAlts(product)}
           placeholder={product.ph}
           sizes="(max-width: 768px) 100vw, 1000px"
           priority
@@ -288,7 +294,7 @@ export default async function ProductPage({
               href="/itron-ert-covers"
               className="text-carolina-ink text-sm font-semibold hover:underline"
             >
-              See all Itron ERT covers &amp; parts →
+              See all index boxes for Itron 100G ERT →
             </Link>
           )}
 
@@ -328,6 +334,36 @@ export default async function ProductPage({
           </div>
         </div>
       </article>
+
+      {/* About this part — fitment, matching seals/screws and ordering, as prose */}
+      {overview.length > 0 && (
+        <section className="max-w-310 mx-auto px-6 pb-12">
+          <div className="max-w-3xl border-t border-line pt-8">
+            <h2 className="font-heading font-bold text-navy text-xl mb-3">
+              About the {product.partNo}
+            </h2>
+            <div className="space-y-3 text-[15px] text-slate-600 leading-relaxed">
+              {overview.map((para, i) => (
+                <p key={i}>
+                  {para.map((seg, j) =>
+                    typeof seg === "string" ? (
+                      seg
+                    ) : (
+                      <Link
+                        key={j}
+                        href={seg.href}
+                        className="text-carolina-ink underline underline-offset-2 hover:text-navy"
+                      >
+                        {seg.text}
+                      </Link>
+                    ),
+                  )}
+                </p>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Related products */}
       {related.length > 0 && (

@@ -29,6 +29,8 @@ export type Product = {
   bullets?: string[];
   desc: string;
   images: string[];
+  /** What each photo shows, in `images` order ("front view", "side view") — drives alt text. */
+  imageViews?: string[];
 };
 
 export type CatalogData = {

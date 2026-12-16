@@ -14,12 +14,13 @@ export function MeterPartsIndex() {
         </h2>
         <p className="text-slate-600 text-[15px] leading-relaxed max-w-3xl mb-10">
           Carolina Moldings molds and stocks a full line of gas meter parts in
-          Charlotte, North Carolina: replacement <strong>gas meter covers</strong>{" "}
-          (index covers, also called index boxes), the <strong>Snap Seal™ security system</strong>{" "}
-          of security seals and plugs, <strong>meter screws</strong> in brass and
-          stainless, snap-on <strong>paint covers</strong>, and shop supplies
-          like gaskets, caps, and connection plugs. Everything is made in the USA
-          and ships same or next day.
+          Charlotte, North Carolina: replacement{" "}
+          <strong>gas meter covers</strong> (index covers, also called index
+          boxes), the <strong>Snap Seal™ security system</strong> of tamper
+          seals and security plugs, replacement <strong>meter screws</strong>,
+          snap-on <strong>paint covers</strong>, and ERT protectors, drive
+          covers and regulator vents. Everything is made in the USA and ships
+          same or next day.
         </p>
 
         <div className="grid gap-10 md:grid-cols-2">
@@ -38,7 +39,8 @@ export function MeterPartsIndex() {
                   <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
                 </Link>
                 <p className="text-slate-500 text-sm mt-1">
-                  Every cover we make, matched to meter models, seals and screws.
+                  Every cover we make, matched to meter models, seals and
+                  screws.
                 </p>
               </li>
               {METER_BRANDS.map((b) => (
@@ -50,7 +52,9 @@ export function MeterPartsIndex() {
                     <span>{`${b.name} index covers & parts`}</span>
                     <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
                   </Link>
-                  <p className="text-slate-500 text-sm mt-1">Fits {b.models}.</p>
+                  <p className="text-slate-500 text-sm mt-1">
+                    Fits {b.models}.
+                  </p>
                 </li>
               ))}
               <li>
@@ -58,12 +62,12 @@ export function MeterPartsIndex() {
                   href="/itron-ert-covers"
                   className="group inline-flex items-center gap-1.5 font-heading font-bold text-navy hover:text-carolina transition-colors"
                 >
-                  <span>Itron ERT covers</span>
+                  <span>Index boxes for Itron 100G ERT on Rockwell &amp; American meters</span>
                   <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
                 </Link>
                 <p className="text-slate-500 text-sm mt-1">
-                  Index covers, protectors &amp; seals for Itron 100G / 500G / 550G
-                  endpoints.
+                  Index covers, protectors &amp; seals for Itron 100G / 500G /
+                  550G endpoints.
                 </p>
               </li>
             </ul>

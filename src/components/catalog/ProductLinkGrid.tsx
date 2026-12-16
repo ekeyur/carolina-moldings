@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ImageCarousel } from "./ImageCarousel";
 import { formatFits, productSlug } from "@/lib/slug";
 import type { Product } from "@/types/product";
+import { productImageAlts } from "@/lib/image-alt";
 
 /**
  * Server-rendered, fully crawlable grid of product links.
@@ -19,6 +20,7 @@ export function ProductLinkGrid({ products }: { products: Product[] }) {
           <ImageCarousel
             images={p.images ?? []}
             alt={p.name}
+            alts={productImageAlts(p)}
             href={`/catalog/${productSlug(p)}`}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
             placeholder={p.ph}

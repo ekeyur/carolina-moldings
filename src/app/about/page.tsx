@@ -56,15 +56,14 @@ export default function AboutPage() {
               About Carolina Moldings
             </p>
             <h1 className="font-heading font-extrabold text-white text-4xl md:text-[2.875rem] leading-[1.05] tracking-[-0.02em] mb-5">
-              Three generations.
-              <br />
-              One standard of quality.
+              Gas meter parts made in Charlotte, NC since 1975.
             </h1>
             <p className="text-[#B9CCE2] text-lg leading-relaxed max-w-140">
-              Since 1975, Carolina Moldings has been one of the leading creators
-              of gas industry materials in the United States — molding security
-              seals, index covers, and meter parts that utilities and OEMs trust
-              in the field every day.
+              Three generations, one standard of quality. Since 1975, Carolina
+              Moldings has been one of the leading creators of gas industry
+              materials in the United States — molding security seals, index
+              covers, and meter parts that utilities and OEMs trust in the field
+              every day.
             </p>
           </div>
           <div className="flex justify-center">

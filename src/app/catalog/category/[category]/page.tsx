@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { BreadcrumbJsonLd } from "@/components/seo/BreadcrumbJsonLd";
 import { pageMetadata } from "@/lib/seo";
 import { ProductLinkGrid } from "@/components/catalog/ProductLinkGrid";
+import { CategoryGuide } from "@/components/catalog/CategoryGuide";
 import {
   CATEGORY_SEO,
   categories,
@@ -31,10 +32,9 @@ export async function generateMetadata({
   if (!category) return {};
 
   const seo = CATEGORY_SEO[id];
-  const count = productsForCategory(id).length;
   const title = seo?.title ?? `${category.name} for Gas Meters`;
   const description =
-    (seo?.intro ?? category.blurb) + ` ${count} parts, made in the USA.`;
+    seo?.metaDescription ?? `${category.blurb} Made in the USA.`;
 
   return pageMetadata({
     title,
@@ -127,8 +127,9 @@ export default async function CategoryPage({
         </div>
       </div>
 
-      <div className="max-w-310 mx-auto px-6 py-10">
+      <div className="max-w-310 mx-auto px-6 py-10 space-y-12">
         <ProductLinkGrid products={items} />
+        <CategoryGuide categoryId={id} />
       </div>
     </>
   );

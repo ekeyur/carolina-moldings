@@ -44,7 +44,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 const TITLE =
   "Carolina Moldings, Inc. — Gas Meter Covers & Security Seals";
 const DESCRIPTION =
-  "Family-owned U.S. manufacturer of gas meter index covers, Snap Seal™ security systems, meter screws, paint covers, and gas fittings. Same or next-day shipping since 1975.";
+  "Family-owned U.S. maker of gas meter index covers, Snap Seal™ tamper seals, meter screws, paint covers and fittings. Same or next-day shipping since 1975.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

@@ -8,6 +8,8 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 type Props = {
   images: string[];
   alt: string;
+  /** Per-photo alt text (same order as `images`); falls back to `alt`. */
+  alts?: string[];
   sizes: string;
   priority?: boolean;
   /** Each slide links here (crawlable). */
@@ -25,13 +27,18 @@ type Props = {
 export function ImageCarousel({
   images: rawImages,
   alt,
+  alts,
   sizes,
   priority,
   href,
   onSlideClick,
   placeholder,
 }: Props) {
-  const images = rawImages.filter(Boolean);
+  // Keep each alt paired with its photo when empty entries are dropped.
+  const photos = rawImages
+    .map((src, i) => ({ src, alt: alts?.[i] ?? (i === 0 ? alt : `${alt}, additional view`) }))
+    .filter((p) => p.src);
+  const images = photos.map((p) => p.src);
   const trackRef = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
   const count = images.length;
@@ -73,11 +80,10 @@ export function ImageCarousel({
         className="flex h-full w-full overflow-x-auto snap-x snap-mandatory overscroll-x-contain scrollbar-none [&::-webkit-scrollbar]:hidden"
       >
         {images.map((src, i) => {
-          const label = count > 1 ? `${alt} — photo ${i + 1} of ${count}` : alt;
           const img = (
             <Image
               src={src}
-              alt={i === 0 ? alt : label}
+              alt={photos[i].alt}
               fill
               sizes={sizes}
               priority={priority && i === 0}

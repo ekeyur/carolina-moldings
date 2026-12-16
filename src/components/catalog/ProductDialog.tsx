@@ -16,6 +16,7 @@ import { useQuote } from "@/context/QuoteContext";
 import { getRecommendedAccessories } from "@/data/screw-compatibility";
 import catalogData from "@/data/carolina-products.json";
 import type { CatalogData, Product } from "@/types/product";
+import { productImageAlts } from "@/lib/image-alt";
 
 const allProducts = (catalogData as CatalogData).products;
 
@@ -53,6 +54,7 @@ export function ProductDialog({ product, open, onClose }: Props) {
               key={product.id}
               images={product.images}
               alt={product.name}
+              alts={productImageAlts(product)}
               placeholder={product.ph}
               sizes="(max-width: 768px) 100vw, 720px"
             />

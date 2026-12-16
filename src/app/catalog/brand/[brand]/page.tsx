@@ -35,15 +35,15 @@ function brandFaqs(brand: MeterBrand, items: Product[]): FaqItem[] {
 
   return [
     {
-      q: `Which gas meter cover fits my ${brand.name} meter?`,
+      q: `Which gas meter cover fits my ${brand.searchName} meter?`,
       a: fitList.length
-        ? `For ${brand.name} meters, ${fitList.join("; ")}. Every cover is a direct replacement molded from UV-stable polycarbonate in the USA.`
+        ? `For ${brand.searchName} meters, ${fitList.join("; ")}. Every cover is a direct replacement molded from UV-stable polycarbonate in the USA.`
         : `Carolina Moldings makes ${items.length} parts for ${brand.models}, molded in the USA as direct replacements for the OEM parts.`,
     },
     ...(sealList.length
       ? [
           {
-            q: `What security seal goes with ${brand.name} index covers?`,
+            q: `What security seal goes with ${brand.searchName} index covers?`,
             a:
               `Match the seal to the cover: ${sealList.join("; ")}.` +
               (osCovers.length
@@ -53,12 +53,12 @@ function brandFaqs(brand: MeterBrand, items: Product[]): FaqItem[] {
         ]
       : []),
     {
-      q: `Are ${brand.name} gas meter covers the same as index covers or index boxes?`,
-      a: `Yes — “gas meter cover,” “index cover” and “index box” all mean the same part. Our ${brand.name} covers install on the original meter with no modification and come bare or with a pre-applied Sure Seal™ gasket.`,
+      q: `Are ${brand.searchName} gas meter covers the same as index covers or index boxes?`,
+      a: `Yes — “gas meter cover,” “index cover” and “index box” all mean the same part. Our ${brand.searchName} covers install on the original meter with no modification and come bare or with a pre-applied Sure Seal™ gasket.`,
     },
     {
-      q: `How do I get pricing and lead time for ${brand.name} parts?`,
-      a: `Add the parts to your quote list and submit it — we reply with pricing, usually within one business day. Most stocked ${brand.name} items ship the same or next business day.`,
+      q: `How do I get pricing and lead time for ${brand.searchName} parts?`,
+      a: `Add the parts to your quote list and submit it — we reply with pricing, usually within one business day. Most stocked ${brand.searchName} items ship the same or next business day.`,
     },
   ];
 }
@@ -90,14 +90,17 @@ export async function generateMetadata({
   const brand = getMeterBrand(slug);
   if (!brand) return {};
 
-  const count = productsForBrand(brand).length;
-  const title = `${brand.name} Gas Meter Covers, Index Covers & Security Seals`;
-  const description = `${count} made-in-USA parts for ${brand.models} — gas meter covers (index boxes), Snap Seal™ security seals, meter screws, and paint covers. Ships same or next day.`;
+  const title = `${brand.searchName} Gas Meter Covers & Parts`;
 
   return pageMetadata({
     title,
-    description,
+    description: brand.metaDescription,
     path: `/catalog/brand/${slug}`,
+    keywords: brand.aka.flatMap((n) => [
+      `${n} gas meter cover`,
+      `${n} index cover`,
+      `${n} meter parts`,
+    ]),
   });
 }
 
@@ -119,7 +122,8 @@ export default async function BrandPage({
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: `${brand.name} Gas Meter Parts`,
+          name: `${brand.searchName} Gas Meter Parts`,
+          alternateName: brand.aka.map((n) => `${n} gas meter parts`),
           url: `${SITE_URL}/catalog/brand/${slug}`,
           about: `Replacement index covers, security seals and screws for ${brand.models}.`,
           isPartOf: { "@id": `${SITE_URL}/#website` },
@@ -157,7 +161,7 @@ export default async function BrandPage({
             <span className="text-white/80">{brand.name}</span>
           </nav>
           <h1 className="font-heading font-extrabold text-white text-2xl sm:text-3xl">
-            {`${brand.name} Gas Meter Covers & Parts`}
+            {`${brand.searchName} Gas Meter Covers & Parts`}
           </h1>
           {/* Direct, quotable answer first — this is the passage search and AI summaries lift. */}
           <p className="text-white/70 mt-3 text-[15px] max-w-3xl leading-relaxed">
@@ -234,7 +238,7 @@ export default async function BrandPage({
         <div className="max-w-310 mx-auto px-6">
           <Faq
             items={brandFaqs(brand, items)}
-            heading={`${brand.name} meter parts — FAQ`}
+            heading={`${brand.searchName} meter parts — FAQ`}
           />
         </div>
       </section>

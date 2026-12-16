@@ -192,7 +192,7 @@ export default function GasMeterCoversPage() {
                   href="/catalog/category/tamper"
                   className="text-carolina-ink underline underline-offset-2 hover:text-navy"
                 >
-                  Snap Seal™ or Tophat security seals
+                  Snap Seal™ or Tophat tamper seals
                 </Link>
                 , or order a commercial security kit that also protects the
                 hand-hole and baseplate screws.
@@ -216,7 +216,7 @@ export default function GasMeterCoversPage() {
                   href="/itron-ert-covers"
                   className="text-carolina-ink underline underline-offset-2 hover:text-navy"
                 >
-                  all Itron ERT covers
+                  all index boxes for Itron 100G ERT
                 </Link>
                 .
               </p>

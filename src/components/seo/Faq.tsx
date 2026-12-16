@@ -15,6 +15,9 @@ export function Faq({
   heading?: string;
   className?: string;
 }) {
+  // Questions sit one level under the section heading; with no heading they
+  // are the page's top-level sections.
+  const Question = heading ? "h3" : "h2";
   if (items.length === 0) return null;
 
   return (
@@ -35,18 +38,20 @@ export function Faq({
           {heading}
         </h2>
       )}
-      <dl className="border-t border-line">
+      {/* Questions are real headings (one level under the section heading) so they're
+          parseable as Q&A, and mirror the FAQPage markup above. */}
+      <div className="border-t border-line">
         {items.map((it) => (
           <div key={it.q} className="border-b border-line py-5">
-            <dt className="font-heading font-bold text-navy text-base sm:text-lg leading-snug">
+            <Question className="font-heading font-bold text-navy text-base sm:text-lg leading-snug">
               {it.q}
-            </dt>
-            <dd className="text-slate-600 text-sm leading-relaxed mt-2 max-w-3xl">
+            </Question>
+            <p className="text-slate-600 text-sm leading-relaxed mt-2 max-w-3xl">
               {it.a}
-            </dd>
+            </p>
           </div>
         ))}
-      </dl>
+      </div>
     </div>
   );
 }

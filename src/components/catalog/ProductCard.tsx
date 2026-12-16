@@ -8,6 +8,7 @@ import { useQuote } from "@/context/QuoteContext";
 import { screwCompatibility } from "@/data/screw-compatibility";
 import { productSlug } from "@/lib/slug";
 import type { Product } from "@/types/product";
+import { productImageAlts } from "@/lib/image-alt";
 
 type Props = {
   product: Product;
@@ -27,6 +28,7 @@ export function ProductCard({ product, onOpen, priority }: Props) {
         <ImageCarousel
           images={product.images}
           alt={product.name}
+          alts={productImageAlts(product)}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
           priority={priority}
           onSlideClick={() => onOpen(product)}

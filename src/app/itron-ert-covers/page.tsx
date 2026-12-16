@@ -10,9 +10,13 @@ import { categories, ertProducts, productSlug } from "@/lib/products";
 import { SITE_URL } from "@/lib/site";
 
 const PATH = "/itron-ert-covers";
-const TITLE = "Itron ERT Covers — 100G / 500G / 550G Index Covers & Seals";
+const TITLE = "Index Boxes for Itron 100G ERT on Rockwell & American Meters";
+/** Visible page name (H1). */
+const NAME = "Index Boxes for Itron 100G ERT on Rockwell and American Meters";
+/** Breadcrumb label. */
+const SHORT_NAME = "Index Boxes for Itron 100G ERT";
 const DESCRIPTION =
-  "Itron ERT covers for American, Rockwell and Itron meters: 100G-A, 100G-R and 100G-I index covers, protectors, paint covers and seals. Made in the USA.";
+  "Index boxes for Itron 100G ERTs on Rockwell and American meters: 100G-R, 100G-A and 100G-I covers, plus protectors, paint covers and seals. Made in USA.";
 
 const SECTION_TITLES: Record<string, string> = {
   index: "Itron ERT index covers",
@@ -81,7 +85,8 @@ export default function ItronErtCoversPage() {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Itron ERT Covers",
+          name: NAME,
+          alternateName: "Itron ERT Covers",
           url: `${SITE_URL}${PATH}`,
           about:
             "Replacement index covers, protectors, paint covers and security seals for Itron ERT endpoints.",
@@ -101,7 +106,7 @@ export default function ItronErtCoversPage() {
         trail={[
           { name: "Home", path: "/" },
           { name: "Catalog", path: "/catalog" },
-          { name: "Itron ERT Covers", path: PATH },
+          { name: SHORT_NAME, path: PATH },
         ]}
       />
 
@@ -116,10 +121,10 @@ export default function ItronErtCoversPage() {
               Catalog
             </Link>
             <ChevronRight className="h-3 w-3 shrink-0" />
-            <span className="text-white/80">Itron ERT Covers</span>
+            <span className="text-white/80">{SHORT_NAME}</span>
           </nav>
           <h1 className="font-heading font-extrabold text-white text-2xl sm:text-3xl">
-            Itron ERT Covers
+            {NAME}
           </h1>
           <p className="text-white/60 mt-2 text-sm max-w-2xl leading-relaxed">
             Replacement index covers for Itron 100G, 500G and 550G ERT endpoints
@@ -152,7 +157,7 @@ export default function ItronErtCoversPage() {
 
       <section className="border-t border-line bg-surface-2 py-14">
         <div className="max-w-310 mx-auto px-6">
-          <Faq items={faqs} heading="Itron ERT covers — FAQ" />
+          <Faq items={faqs} heading="Itron 100G ERT index boxes — FAQ" />
           <p className="text-slate-500 text-xs mt-8 max-w-3xl">
             Itron and ERT are trademarks of Itron, Inc. Carolina Moldings is not
             affiliated with Itron; names are used only to identify compatible

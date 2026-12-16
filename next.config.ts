@@ -56,6 +56,29 @@ const renamedRedirects = [
     "r-105-commercial-tamper-kit",
     "r-105-commercial-security-kit-fits-rockwell-r-415-750-3000",
   ],
+  // TS Plug split into Red and Carolina Blue; the original page is the red plug.
+  [
+    "ts-plug-fits-rockwell-covers-cups-top-castings",
+    "ts-plug-red-fits-rockwell-covers-cups-top-castings",
+  ],
+  ["ts-plug", "ts-plug-red-fits-rockwell-covers-cups-top-castings"],
+  // 30-S renamed to "Combo Head"; 36-S renamed to "Phillips".
+  [
+    "30-s-index-cover-screw-fits-a-101-a-101-os",
+    "30-s-combo-head-index-cover-screw-fits-a-101-a-101-os",
+  ],
+  [
+    "30-s-index-cover-screw",
+    "30-s-combo-head-index-cover-screw-fits-a-101-a-101-os",
+  ],
+  [
+    "36-s-index-screw-for-american-residential-index-fits-a-101-a-101-os",
+    "36-s-phillips-index-screw-for-american-residential-index-fits-a-101-a-101-os",
+  ],
+  [
+    "36-s-index-screw-for-american-residential-index",
+    "36-s-phillips-index-screw-for-american-residential-index-fits-a-101-a-101-os",
+  ],
 ].map(([from, to]) => ({
   source: `/catalog/${from}`,
   destination: `/catalog/${to}`,

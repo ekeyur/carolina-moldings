@@ -7,6 +7,8 @@ import { ZoomImage } from "./ZoomImage";
 type Props = {
   images: string[];
   alt: string;
+  /** Per-photo alt text (same order as `images`); falls back to `alt`. */
+  alts?: string[];
   /** Shown when there are no images. */
   placeholder?: string;
   /** `sizes` for the main image; ask for ~2× the display width so the zoom stays sharp. */
@@ -18,11 +20,19 @@ type Props = {
 export function ProductGallery({
   images: rawImages,
   alt,
+  alts,
   placeholder,
   sizes,
   priority,
 }: Props) {
-  const images = rawImages.filter(Boolean);
+  // Keep each alt paired with its photo when empty entries are dropped.
+  const photos = rawImages
+    .map((src, i) => ({
+      src,
+      alt: alts?.[i] ?? (i === 0 ? alt : `${alt}, additional view`),
+    }))
+    .filter((p) => p.src);
+  const images = photos.map((p) => p.src);
   const [active, setActive] = useState(0);
   const current = images[Math.min(active, images.length - 1)];
 
@@ -33,7 +43,7 @@ export function ProductGallery({
           <ZoomImage
             key={current}
             src={current}
-            alt={active === 0 ? alt : `${alt} — photo ${active + 1}`}
+            alt={photos[Math.min(active, photos.length - 1)].alt}
             sizes={sizes}
             priority={priority}
           />
@@ -52,7 +62,6 @@ export function ProductGallery({
               type="button"
               onClick={() => setActive(i)}
               onMouseEnter={() => setActive(i)}
-              aria-label={`Show photo ${i + 1} of ${images.length}`}
               aria-current={i === active}
               className={`relative w-16 h-16 rounded border-2 bg-white overflow-hidden transition-colors cursor-pointer ${
                 i === active
@@ -60,9 +69,10 @@ export function ProductGallery({
                   : "border-line hover:border-slate-400"
               }`}
             >
+              {/* The thumbnail's alt is the button's accessible name. */}
               <Image
                 src={img}
-                alt=""
+                alt={photos[i].alt}
                 fill
                 sizes="64px"
                 className="object-contain p-0.5"

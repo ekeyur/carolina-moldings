@@ -106,7 +106,7 @@ export default function Itron100gDataloggingPage() {
       <BreadcrumbJsonLd
         trail={[
           { name: "Home", path: "/" },
-          { name: "Itron ERT Covers", path: "/itron-ert-covers" },
+          { name: "Index Boxes for Itron 100G ERT", path: "/itron-ert-covers" },
           { name: "Itron 100G Datalogging", path: PATH },
         ]}
       />
@@ -119,7 +119,7 @@ export default function Itron100gDataloggingPage() {
             className="flex flex-wrap items-center gap-1.5 text-xs text-white/50 mb-3"
           >
             <Link href="/itron-ert-covers" className="hover:text-carolina">
-              Itron ERT Covers
+              Index Boxes for Itron 100G ERT
             </Link>
             <ChevronRight className="h-3 w-3 shrink-0" />
             <span className="text-white/80">Itron 100G Datalogging</span>
@@ -231,7 +231,7 @@ export default function Itron100gDataloggingPage() {
             href="/itron-ert-covers"
             className="font-semibold text-carolina-ink hover:underline"
           >
-            See all Itron ERT covers &amp; parts →
+            See all index boxes for Itron 100G ERT →
           </Link>
         </p>
       </div>
