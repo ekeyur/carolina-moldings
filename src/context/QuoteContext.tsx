@@ -2,6 +2,9 @@
 
 import React, { createContext, useContext, useEffect, useState } from "react";
 import { getCaseQty } from "@/lib/case-qty";
+import renamedImagesJson from "@/data/image-redirects.json";
+
+const renamedImages = renamedImagesJson as Record<string, string>;
 
 export type QuoteItem = {
   id: string;
@@ -44,7 +47,14 @@ export function QuoteProvider({ children }: { children: React.ReactNode }) {
       const stored = localStorage.getItem(STORAGE_KEY);
       if (stored) {
         const parsed: QuoteItem[] = JSON.parse(stored);
-        setItems(parsed.map((i) => ({ ...i, quantity: snapToCase(i.id, i.quantity) })));
+        setItems(
+          parsed.map((i) => ({
+            ...i,
+            quantity: snapToCase(i.id, i.quantity),
+            // Product photos were renamed; fix thumbnails in saved quote lists.
+            image: i.image ? (renamedImages[i.image] ?? i.image) : i.image,
+          })),
+        );
       }
     } catch {
       // ignore corrupt storage

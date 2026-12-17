@@ -64,9 +64,9 @@
       ],
       "desc": "Index cover for American / Honeywell AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters. Comes with or without the Sure Seal Gasket preapplied.",
       "images": [
-        "/products/a101.webp",
-        "/products/a101-1.webp",
-        "/products/a101-2.webp"
+        "/products/a-101-index-cover-front-view.webp",
+        "/products/a-101-index-cover-angled-view.webp",
+        "/products/a-101-index-cover-installed-on-a-residential-gas-meter.webp"
       ],
       "imageViews": [
         "front view",
@@ -96,7 +96,10 @@
       "tamperCompatible": false,
       "bullets": ["Incompatible with Snap Seal security plugs"],
       "desc": "Open-style A-101 index cover for American / Honeywell AC-250, AM-250, AT-210, AT-250, AL-425 and AC-630 meters. Available with or without the Sure Seal preapplied gasket.",
-      "images": ["/products/a101os.webp", "/products/a101os-1.webp"],
+      "images": [
+        "/products/a-101-os-index-cover-front-view.webp",
+        "/products/a-101-os-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -117,7 +120,10 @@
         "Security System Kit available"
       ],
       "desc": "Index cover for American 35B–500B, AL-800–AL5000 and Turbine meters. Includes the optional Sure Seal preapplied gasket.",
-      "images": ["/products/a103os.webp", "/products/a103os-1.webp"],
+      "images": [
+        "/products/a-103-index-cover-front-view.webp",
+        "/products/a-103-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -139,9 +145,9 @@
       ],
       "desc": "Index cover for American 35B–500B, AL-800–AL5000 and Turbine meters. Includes the optional Sure Seal preapplied gasket.",
       "images": [
-        "/products/a103cc.webp",
-        "/products/a103cc-1.webp",
-        "/products/a103cc-2.webp"
+        "/products/a-103-cc-index-cover-front-view.webp",
+        "/products/a-103-cc-index-cover-angled-view.webp",
+        "/products/a-103-cc-index-cover-installed-on-a-commercial-gas-meter.webp"
       ],
       "imageViews": [
         "front view",
@@ -163,14 +169,22 @@
       "tamperCompatible": false,
       "bullets": ["Incompatible with Snap Seal security plugs"],
       "desc": "Open-style A-103 index cover for American 35B–500B and AL-800–AL5000 meters. Optional Sure Seal preapplied gasket.",
-      "images": ["/products/a103os.webp", "/products/a103os-1.webp"],
+      "images": [
+        "/products/a-103-index-cover-front-view.webp",
+        "/products/a-103-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
       "id": "a100g",
-      "name": "100G-A Index Cover",
+      "slug": "100g-a-datalogging-index-cover-american-elster-mld-0200-002",
+      "name": "100G-A Datalogging Index Cover for American / Elster Meters – Itron 100G (MLD-0200-002)",
+      "altNames": [
+        "100G Datalogging Index Cover – American Elster Residential"
+      ],
       "partNo": "100G-A",
-      "seoTitle": "100G-A Index Cover for Itron 100G ERT on American Meters (MLD-0200-002)",
+      "seoTitle": "100G Datalogging Index Cover – American Elster (MLD-0200-002)",
+      "seoDescription": "100G datalogging index cover for American / Elster residential meters, compatible with Itron 100G (MLD-0200-002). Takes Tophat seals. Made in the USA.",
       "cat": "index",
       "altPartNos": ["MLD-0200-002"],
       "brand": "American / Honeywell",
@@ -184,8 +198,11 @@
         "Compatible with 2 Tophat security plugs (not included)",
         "Security System Kit available"
       ],
-      "desc": "100G Datalogging Index Cover – American Elster Residential - Compatible with Itron 100G (MLD-0200-002)",
-      "images": ["/products/a100g.webp", "/products/a100g-1.webp"],
+      "desc": "100G datalogging index cover for American / Elster residential meters fitted with an Itron 100G ERT module. Compatible with Itron 100G (MLD-0200-002).",
+      "images": [
+        "/products/100g-a-index-cover-front-view.webp",
+        "/products/100g-a-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -207,9 +224,9 @@
       ],
       "desc": "Index cover for Rockwell / Xylem 150 and 415 short-screw meters.",
       "images": [
-        "/products/r103.webp",
-        "/products/r103-1.webp",
-        "/products/r103-2.webp"
+        "/products/r-103-index-cover-front-view.webp",
+        "/products/r-103-index-cover-angled-view.webp",
+        "/products/r-103-index-cover-installed-on-a-residential-gas-meter.webp"
       ],
       "imageViews": [
         "front view",
@@ -231,7 +248,10 @@
       "tamperCompatible": false,
       "bullets": ["Incompatible with Snap Seal security plugs"],
       "desc": "Open-style R-103 index cover for Rockwell / Xylem 150 and 415 short-screw meters. Optional Sure Seal preapplied gasket.",
-      "images": ["/products/r103os.webp", "/products/r103os-1.webp"],
+      "images": [
+        "/products/r-103-os-index-cover-front-view.webp",
+        "/products/r-103-os-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -251,14 +271,22 @@
         "R-105 Commercial Security Kit available"
       ],
       "desc": "Commercial index cover for Rockwell R-415 and 750–3000 meters.",
-      "images": ["/products/r105.webp", "/products/r105-1.webp"],
+      "images": [
+        "/products/r-105-index-cover-front-view.webp",
+        "/products/r-105-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
       "id": "r100g",
-      "name": "100G-R Index Cover",
+      "slug": "100g-r-datalogging-index-cover-sensus-rockwell-mld-0200-006",
+      "name": "100G-R Datalogging Index Cover for Sensus / Rockwell Meters – Itron 100G (MLD-0200-006)",
+      "altNames": [
+        "100G Datalogging Index Cover – Sensus Rockwell Residential"
+      ],
       "partNo": "100G-R",
-      "seoTitle": "100G-R Index Cover for Itron 100G ERT on Rockwell Meters (MLD-0200-006)",
+      "seoTitle": "100G Datalogging Index Cover – Sensus Rockwell (MLD-0200-006)",
+      "seoDescription": "100G datalogging index cover for Sensus / Rockwell residential meters, compatible with Itron 100G (MLD-0200-006). Takes Tophat seals. Made in the USA.",
       "cat": "index",
       "altPartNos": ["MLD-0200-006"],
       "brand": "Rockwell / Xylem",
@@ -272,8 +300,11 @@
         "Compatible with 2 Tophat security plugs (not included)",
         "Security System Kit available"
       ],
-      "desc": "100G Datalogging Index Cover – Sensus Rockwell Residential - Compatible with Itron 100G (MLD-0200-006)",
-      "images": ["/products/r100g.webp", "/products/r100g-1.webp"],
+      "desc": "100G datalogging index cover for Sensus / Rockwell residential meters fitted with an Itron 100G ERT module. Compatible with Itron 100G (MLD-0200-006).",
+      "images": [
+        "/products/100g-r-index-cover-front-view.webp",
+        "/products/100g-r-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -293,14 +324,20 @@
         "Available with or without Sure Seal gasket"
       ],
       "desc": "Index cover for Sprague 175–400 slant-face meters.",
-      "images": ["/products/s105.webp", "/products/s105-1.webp"],
+      "images": [
+        "/products/s-105-index-cover-front-view.webp",
+        "/products/s-105-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
       "id": "i100g",
-      "name": "100G-I Index Cover",
+      "slug": "100g-i-datalogging-index-cover-itron-sprague-mld-0200-014",
+      "name": "100G-I Datalogging Index Cover for Itron / Sprague Meters – Itron 100G (MLD-0200-014)",
+      "altNames": ["100G Datalogging Index Cover – Itron Sprague Residential"],
       "partNo": "100G-I",
-      "seoTitle": "100G-I Index Cover for Itron 100G ERT on Sprague Meters (MLD-0200-014)",
+      "seoTitle": "100G Datalogging Index Cover – Itron Sprague (MLD-0200-014)",
+      "seoDescription": "100G datalogging index cover for Itron / Sprague residential meters, compatible with Itron 100G (MLD-0200-014). Takes Tophat seals. Made in the USA.",
       "cat": "index",
       "altPartNos": ["MLD-0200-014"],
       "brand": "Sprague / Itron",
@@ -314,8 +351,11 @@
         "Compatible with 2 Tophat security plugs (not included)",
         "Security System Kit available"
       ],
-      "desc": "100G Datalogging Index Cover – Itron Sprague Residential - Compatible with Itron 100G (MLD-0200-014)",
-      "images": ["/products/i100g.webp", "/products/i100g-1.webp"],
+      "desc": "100G datalogging index cover for Itron / Sprague residential meters fitted with an Itron 100G ERT module. Compatible with Itron 100G (MLD-0200-014).",
+      "images": [
+        "/products/100g-i-index-cover-front-view.webp",
+        "/products/100g-i-index-cover-angled-view.webp"
+      ],
       "imageViews": ["front view", "angled view"]
     },
     {
@@ -330,7 +370,10 @@
       "pack": "1000 / Bag",
       "fits": "A-101, A-101-OS, A-103, R-103, M-110, N-108",
       "desc": "The original red-plug security seal that set the industry standard. Fits index covers A-101, A-103, W-175, R-103, R-109, S-104–S-107, M-110, N-108 and Cup #1 / Cup #8. Snaps on and cannot be removed without visibly breaking.",
-      "images": ["/products/ss1.webp", "/products/ss1-1.webp"],
+      "images": [
+        "/products/ss-1-snap-seal-close-up.webp",
+        "/products/ss-1-snap-seal-top-and-side-views.webp"
+      ],
       "imageViews": ["close-up", "top and side views"]
     },
     {
@@ -344,7 +387,10 @@
       "pack": "1000 / Bag",
       "fits": "R-105 index cover, Cup #2",
       "desc": "Larger Snap Seal sized for the R-105 index cover and Cup #2.",
-      "images": ["/products/ss2.webp", "/products/ss2-1.webp"],
+      "images": [
+        "/products/ss-2-snap-seal-close-up.webp",
+        "/products/ss-2-snap-seal-top-and-side-views.webp"
+      ],
       "imageViews": ["close-up", "top and side views"]
     },
     {
@@ -358,7 +404,10 @@
       "pack": "As needed",
       "fits": "AHH / ABP / RHH Cup #3 bushings",
       "desc": "Commercial Snap Seal that seats in AHH, ABP and RHH Cup #3 bushings — protects hand-hole and baseplate screws on commercial American and Rockwell meters.",
-      "images": ["/products/ss3.webp", "/products/ss3-1.webp"],
+      "images": [
+        "/products/ss-3-snap-seal-close-up.webp",
+        "/products/ss-3-snap-seal-top-and-side-views.webp"
+      ],
       "imageViews": ["close-up", "top and side views"]
     },
     {
@@ -374,7 +423,10 @@
       "pack": "1000 / Bag & 20 / Bag",
       "fits": "American covers, cups, top castings; Itron ERT",
       "desc": "Tophat Security Seal for American Meter index covers, cups and meter top castings. Tamper seals used with Itron gas ERT and telemetry modules.",
-      "images": ["/products/tophat.webp", "/products/tophat-1.webp"],
+      "images": [
+        "/products/tophat-security-seal-pair.webp",
+        "/products/tophat-security-seal-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of seals", "top and side views"]
     },
     {
@@ -389,7 +441,7 @@
       "pack": "1000 / Bag & 20 / Bag",
       "fits": "Rockwell covers, cups, top castings",
       "desc": "Security Seal for Rockwell Meter index covers, cups and meter top castings.",
-      "images": ["/products/tsplug.png"]
+      "images": ["/products/ts-plug-security-seal.png"]
     },
     {
       "id": "tsplugblue",
@@ -403,7 +455,10 @@
       "pack": "1000 / Bag & 20 / Bag",
       "fits": "Rockwell covers, cups, top castings",
       "desc": "Carolina Blue Security Seal for Rockwell Meter index covers, cups and meter top castings.",
-      "images": ["/products/tsplugblue.webp", "/products/tsplugblue-1.webp"],
+      "images": [
+        "/products/ts-plug-carolina-blue-security-seal-pair.webp",
+        "/products/ts-plug-carolina-blue-security-seal-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of plugs", "top and side views"]
     },
     {
@@ -424,7 +479,7 @@
         "Available in any seal color we offer"
       ],
       "desc": "We can laser engrave any of the security seals shown on our website with your company name and the year. Engraving identifies your seals at a glance and makes it easy to tell which year a meter was sealed. This is especially popular with our Canadian customers. Contact us with the seal, color and text you need.",
-      "images": ["/products/engravedseals.webp"]
+      "images": ["/products/engraved-seals-security-seal.webp"]
     },
     {
       "id": "cup1",
@@ -438,9 +493,9 @@
       "fits": "Rockwell & Sprague residential hand-hole",
       "desc": "Fits Rockwell and Sprague residential hand-hole plates. Uses Snap Seal #1 and a 10-24 pan-head screw.",
       "images": [
-        "/products/cup1.webp",
-        "/products/cup1-1.webp",
-        "/products/cup1-2.webp"
+        "/products/cup-1-security-cup-pair.webp",
+        "/products/cup-1-security-cup-top-and-side-views.webp",
+        "/products/cup-1-security-cup-installed-on-a-gas-meter.webp"
       ],
       "imageViews": [
         "pair of cups",
@@ -459,7 +514,10 @@
       "pack": "500 / Bag",
       "fits": "American residential hand-hole plate",
       "desc": "Fits the American residential hand-hole plate. Uses Snap Seal #2 and a 1/4-20 pan-head screw.",
-      "images": ["/products/cup2.webp", "/products/cup2-1.webp"],
+      "images": [
+        "/products/cup-2-security-cup-pair.webp",
+        "/products/cup-2-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -473,7 +531,10 @@
       "pack": "500 / Bag",
       "fits": "American commercial index mounting screw",
       "desc": "Fits the American commercial index mounting screw. Uses Snap Seal #1 and an 8/32 x 5/8 pan-head screw.",
-      "images": ["/products/cup8.webp", "/products/cup8-1.webp"],
+      "images": [
+        "/products/cup-8-security-cup-pair.webp",
+        "/products/cup-8-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -487,7 +548,10 @@
       "pack": "500 / Bag",
       "fits": "American residential hand hole",
       "desc": "Hand-hole corner-tab cup for the American residential hand hole. Uses a Tophat security plug and a 1/4-20 pan-head screw.",
-      "images": ["/products/cuptophat.webp", "/products/cuptophat-1.webp"],
+      "images": [
+        "/products/cup-tophat-security-cup-pair.webp",
+        "/products/cup-tophat-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -501,7 +565,10 @@
       "pack": "500 / Bag",
       "fits": "American residential hex hand-hole plate",
       "desc": "Fits the American residential hex hand-hole plate. Uses Snap Seal #1 and a 1/4-20 fillister-head screw.",
-      "images": ["/products/cuphex.webp", "/products/cuphex-1.webp"],
+      "images": [
+        "/products/cup-hex-security-cup-pair.webp",
+        "/products/cup-hex-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -516,7 +583,10 @@
       "pack": "As needed",
       "fits": "Commercial American & Rockwell hand-hole / baseplate",
       "desc": "Commercial bushings used with SS #3: AHH protects the American hand-hole (35B–AL5000, 3/8 allen), RHH protects the Rockwell hand-hole (R-415–3000, 5/16 allen), ABP protects the American baseplate (18×18 fillister).",
-      "images": ["/products/cup3.webp", "/products/cup3-1.webp"],
+      "images": [
+        "/products/cup-3-security-cup-pair.webp",
+        "/products/cup-3-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -534,7 +604,10 @@
         "Mounts with the 35-S allen screw"
       ],
       "desc": "Cup #3 bushing that protects the American commercial hand-hole (35B–AL5000, 3/8 allen). Used with SS #3.",
-      "images": ["/products/cupahh.webp", "/products/cupahh-1.webp"],
+      "images": [
+        "/products/cup-ahh-security-cup-pair.webp",
+        "/products/cup-ahh-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -552,7 +625,10 @@
         "Mounts with the 34-S fillister screw"
       ],
       "desc": "Cup #3 bushing that protects the American commercial baseplate screw (18×18 fillister). Used with SS #3.",
-      "images": ["/products/cupabp.webp", "/products/cupabp-1.webp"],
+      "images": [
+        "/products/cup-abp-security-cup-pair.webp",
+        "/products/cup-abp-security-cup-top-and-side-views.webp"
+      ],
       "imageViews": ["pair of cups", "top and side views"]
     },
     {
@@ -593,7 +669,7 @@
       "pack": "As needed",
       "fits": "A-101, A-101-OS index covers",
       "desc": "Snap-on paint cover that protects the register and reading window of A-101 and A-101-OS index covers while meter sets are field-painted.",
-      "images": ["/products/pca1.png"]
+      "images": ["/products/pc-a1-paint-cover.png"]
     },
     {
       "id": "pca3",
@@ -606,7 +682,7 @@
       "pack": "As needed",
       "fits": "A-103, A-103-OS index covers",
       "desc": "Paint cover for A-103 and A-103-OS index covers.",
-      "images": ["/products/pca3.png"]
+      "images": ["/products/pc-a3-paint-cover.png"]
     },
     {
       "id": "pca100g",
@@ -619,7 +695,7 @@
       "pack": "As needed",
       "fits": "A-100G index cover",
       "desc": "Paint cover for the A-100G index cover.",
-      "images": ["/products/pca100g.png"]
+      "images": ["/products/pc-a-100g-paint-cover.png"]
     },
     {
       "id": "pca3hinged",
@@ -632,7 +708,7 @@
       "pack": "As needed",
       "fits": "A-103 Index Cover",
       "desc": "Hinged paint cover designed for the A-103 index cover — flips open for meter reading without removing the cover.",
-      "images": ["/products/pca3hinged.png"]
+      "images": ["/products/pc-a3-hinged-paint-cover.png"]
     },
     {
       "id": "pcr3",
@@ -645,7 +721,7 @@
       "pack": "As needed",
       "fits": "R-103, R-103-OS, R-104 index covers",
       "desc": "Paint cover for R-103, R-103-OS and R-104 index covers.",
-      "images": ["/products/pcr3.png"]
+      "images": ["/products/pc-r3-paint-cover.png"]
     },
     {
       "id": "pcr100g",
@@ -658,7 +734,7 @@
       "pack": "As needed",
       "fits": "100G-R index cover",
       "desc": "Paint cover for the R-100G index cover.",
-      "images": ["/products/pcr100g.png"]
+      "images": ["/products/pc-100g-r-paint-cover.png"]
     },
     {
       "id": "pcr5",
@@ -671,7 +747,7 @@
       "pack": "As needed",
       "fits": "R-105 Index Cover",
       "desc": "Paint cover for the R-105 index cover.",
-      "images": ["/products/pcr5.png"]
+      "images": ["/products/pc-r5-paint-cover.png"]
     },
     {
       "id": "s30",
@@ -679,6 +755,7 @@
       "altNames": ["Combo Head Screw for Index Box"],
       "partNo": "30-S",
       "altPartNos": ["10347P174", "10347P143"],
+      "seoTitle": "30-S Combo Head Index Cover Screw for American A-101 (1/4-20)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -686,13 +763,17 @@
       "fits": "A-101, A-101-OS",
       "spec": "1/4-20 x 5/8 fillister head",
       "desc": "1/4-20 x 5/8 fillister-head index cover screw for American A-101 and A-101-OS covers.",
-      "images": ["/products/s30-2.webp", "/products/s30-1.webp"],
+      "images": [
+        "/products/30-s-meter-screw-combo-head-view.webp",
+        "/products/30-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["combo-head view", "side view showing the thread"]
     },
     {
       "id": "s31",
       "name": "31-S Cup Screw",
       "partNo": "31-S",
+      "seoTitle": "31-S Cup Screw for Cup #2 Security Cup (1/4-20 x 3/4 Pan Head)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -700,13 +781,17 @@
       "fits": "Cup #2",
       "spec": "1/4-20 x 3/4 pan head",
       "desc": "1/4-20 x 3/4 pan-head screw for Cup #2.",
-      "images": ["/products/s31.webp", "/products/s31-1.webp"],
+      "images": [
+        "/products/31-s-meter-screw-head-view.webp",
+        "/products/31-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s32",
       "name": "32-S Index Cover Screw",
       "partNo": "32-S",
+      "seoTitle": "32-S Index Cover Screw for American A-103 (12-24 x 1/2)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -714,13 +799,17 @@
       "fits": "A-103, A-103-OS",
       "spec": "12-24 x 1/2 fillister head",
       "desc": "12-24 x 1/2 fillister-head index cover screw for American A-103 and A-103-OS covers.",
-      "images": ["/products/s32.webp", "/products/s32-1.webp"],
+      "images": [
+        "/products/32-s-meter-screw-head-view.webp",
+        "/products/32-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s33",
       "name": "33-S Index Mounting Screw",
       "partNo": "33-S",
+      "seoTitle": "33-S Index Mounting Screw for American A-103 Brass Index (8-32)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -728,13 +817,17 @@
       "fits": "Back of A-103 / A-103-OS, Cup #8",
       "spec": "8-32 x 5/8 binder head",
       "desc": "8-32 x 5/8 binder-head index mounting screw for the back of A-103 / A-103-OS covers and Cup #8.",
-      "images": ["/products/s33.webp", "/products/s33-1.webp"],
+      "images": [
+        "/products/33-s-meter-screw-head-view.webp",
+        "/products/33-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s33sp",
       "name": "33-SP Plastite Index Mounting Screw",
       "partNo": "33-SP",
+      "seoTitle": "33-SP Plastite Index Screw for American A-103 Plastic Index",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -742,13 +835,17 @@
       "fits": "Back of A-103 / A-103-OS, Cup #8 (plastic index)",
       "spec": "#8 x 5/8 plastite Phillips head",
       "desc": "#8 x 5/8 plastite (thread-forming) Phillips-head index mounting screw for the back of A-103 / A-103-OS covers and Cup #8. Use 33-SP for plastic indexes; use 33-S for brass indexes.",
-      "images": ["/products/s33sp.webp", "/products/s33sp-1.webp"],
+      "images": [
+        "/products/33-sp-meter-screw-head-view.webp",
+        "/products/33-sp-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s34",
       "name": "34-S Cup ABP Screw",
       "partNo": "34-S",
+      "seoTitle": "34-S Cup ABP Screw for American Commercial Baseplate",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -756,13 +853,17 @@
       "fits": "Cup ABP",
       "spec": "18 x 18 x 1-1/8 fillister head",
       "desc": "18 x 18 x 1-1/8 fillister-head screw for Cup ABP.",
-      "images": ["/products/s34.webp", "/products/s34-1.webp"],
+      "images": [
+        "/products/34-s-meter-screw-head-view.webp",
+        "/products/34-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s35",
       "name": "35-S Cup AHH Screw",
       "partNo": "35-S",
+      "seoTitle": "35-S Allen Screw for Cup AHH, American Hand-Hole (3/8-16)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -770,13 +871,17 @@
       "fits": "Cup AHH",
       "spec": "3/8-16 x 1-1/2 allen head",
       "desc": "3/8 x 1-1/2 allen-head screw for Cup AHH.",
-      "images": ["/products/s35.webp", "/products/s35-1.webp"],
+      "images": [
+        "/products/35-s-meter-screw-head-view.webp",
+        "/products/35-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s36",
       "name": "36-S Phillips Index Screw for American Residential Index",
       "partNo": "36-S",
+      "seoTitle": "36-S Phillips Index Screw for American A-101 (8-32 x 3/16)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -784,13 +889,17 @@
       "fits": "A-101, A-101-OS",
       "spec": "8-32 x 3/16 round head",
       "desc": "8-32 x 3/16 round-head screw for the American AL-175 / 250 index.",
-      "images": ["/products/s36.webp", "/products/s36-1.webp"],
+      "images": [
+        "/products/36-s-meter-screw-head-view.webp",
+        "/products/36-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s37",
       "name": "37-S Combo Case Screw",
       "partNo": "37-S",
+      "seoTitle": "37-S Combo Case Screw for Rockwell Gas Meters (1/4-20 x 3/4)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -798,13 +907,17 @@
       "fits": "Rockwell combo case",
       "spec": "1/4-20 x 3/4",
       "desc": "1/4-20 x 3/4 Rockwell combo case screw.",
-      "images": ["/products/s37.webp", "/products/s37-1.webp"],
+      "images": [
+        "/products/37-s-meter-screw-head-view.webp",
+        "/products/37-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s51",
       "name": "51-S Fillister Screw",
       "partNo": "51-S",
+      "seoTitle": "51-S Fillister Screw for Rockwell R-103 & Sprague S-105",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -812,13 +925,17 @@
       "fits": "R-103, R-103-OS, S-105",
       "spec": "10-24 x 1/2 fillister head",
       "desc": "10-24 x 1/2 fillister-head screw for R-103 / R-103-OS index covers and the Sprague S-105.",
-      "images": ["/products/s51.webp", "/products/s51-1.webp"],
+      "images": [
+        "/products/51-s-meter-screw-head-view.webp",
+        "/products/51-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s41",
       "name": "41-S Fillister Screw",
       "partNo": "41-S",
+      "seoTitle": "41-S Fillister Screw for Rockwell R-104 & ERT Covers (10-24)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -826,13 +943,17 @@
       "fits": "R-104, Rockwell ERT index cover",
       "spec": "10-24 x 3/4 fillister head",
       "desc": "10-24 x 3/4 fillister-head screw for R-104 and the Rockwell ERT index cover.",
-      "images": ["/products/s41.webp", "/products/s41-1.webp"],
+      "images": [
+        "/products/41-s-meter-screw-head-view.webp",
+        "/products/41-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s42",
       "name": "42-S Allen Screw",
       "partNo": "42-S",
+      "seoTitle": "42-S Allen Screw for Rockwell R-105 & RHH Cup (5/16-18 x 1)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -840,13 +961,17 @@
       "fits": "RHH Cup & R-105 index cover",
       "spec": "5/16-18 x 1 allen head",
       "desc": "5/16 x 18 x 1 allen-head screw for the RHH Cup and R-105 index cover.",
-      "images": ["/products/s42.webp", "/products/s42-1.webp"],
+      "images": [
+        "/products/42-s-meter-screw-head-view.webp",
+        "/products/42-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s43",
       "name": "43-S Cup #1 Screw",
       "partNo": "43-S",
+      "seoTitle": "43-S Pan Head Screw for Cup #1 Security Cup (10-24 x 5/8)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -860,6 +985,7 @@
       "id": "s44",
       "name": "44-S Fillister Screw",
       "partNo": "44-S",
+      "seoTitle": "44-S Fillister Screw for Rockwell R-105 Cover (5/16-18 x 1)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -867,13 +993,17 @@
       "fits": "R-105",
       "spec": "5/16-18 x 1 fillister head",
       "desc": "5/16 x 18 x 1 fillister-head screw for R-105.",
-      "images": ["/products/s44.webp", "/products/s44-1.webp"],
+      "images": [
+        "/products/44-s-meter-screw-head-view.webp",
+        "/products/44-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s45",
       "name": "45-S Rockwell Index Screw",
       "partNo": "45-S",
+      "seoTitle": "45-S Rockwell Index Screw (6-32 x 5/8 Fillister Head)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -881,13 +1011,17 @@
       "fits": "Rockwell index",
       "spec": "6-32 x 5/8 fillister head",
       "desc": "6-32 x 5/8 fillister-head screw for the Rockwell index.",
-      "images": ["/products/s45.webp", "/products/s45-1.webp"],
+      "images": [
+        "/products/45-s-meter-screw-head-view.webp",
+        "/products/45-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s53",
       "name": "53-S Long-Thread Screw",
       "partNo": "53-S",
+      "seoTitle": "53-S Long-Thread Screw for Rockwell R-103 & Hand-Hole Cover",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -901,6 +1035,7 @@
       "id": "s50",
       "name": "50-S Flat-Head Screw",
       "partNo": "50-S",
+      "seoTitle": "50-S Flat Head Screw for Sprague S-104 (10-24)",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -908,13 +1043,17 @@
       "fits": "S-104",
       "spec": "10-24 x 1 x 5/8 flat head",
       "desc": "10-24 x 1 x 5/8 flat-head screw for the Sprague S-104.",
-      "images": ["/products/s50.webp", "/products/s50-1.webp"],
+      "images": [
+        "/products/50-s-meter-screw-head-view.webp",
+        "/products/50-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
       "id": "s52",
       "name": "52-S Drive Stud",
       "partNo": "52-S",
+      "seoTitle": "52-S #6 Drive Stud for Sprague S-104 / S-105 Badge Plate",
       "cat": "screws",
       "ph": "METER SCREW",
       "material": "Plated steel",
@@ -928,6 +1067,7 @@
       "id": "s54",
       "name": "54-S Pan-Head Screw",
       "partNo": "54-S",
+      "seoTitle": "54-S Pan Head Screw for Sprague Residential Index (10-24)",
       "cat": "screws",
       "altPartNos": ["010040-001"],
       "ph": "METER SCREW",
@@ -936,7 +1076,10 @@
       "fits": "Residential Sprague index",
       "spec": "10-24 x 1/4 pan head",
       "desc": "10-24 x 1/4 pan-head screw for the residential Sprague index.",
-      "images": ["/products/s54.webp", "/products/s54-1.webp"],
+      "images": [
+        "/products/54-s-meter-screw-head-view.webp",
+        "/products/54-s-meter-screw-side-view.webp"
+      ],
       "imageViews": ["head view", "side view showing the thread"]
     },
     {
@@ -950,7 +1093,7 @@
       "pack": "As needed",
       "fits": "Commercial ERT meters",
       "desc": "Commercial ERT protector — guards the wriggler of your meter before anything bad happens. Essential protection for exposed meter components.",
-      "images": ["/products/cep.png"]
+      "images": ["/products/cep-ert-protector.png"]
     },
     {
       "id": "idc",
@@ -963,7 +1106,7 @@
       "pack": "As needed",
       "fits": "Standard meter drives",
       "desc": "Protective cover that safeguards the wriggler of your meter from damage and environmental factors.",
-      "images": ["/products/idc.webp"]
+      "images": ["/products/idc-instrument-drive-cover.webp"]
     },
     {
       "id": "m110os",
@@ -976,7 +1119,7 @@
       "pack": "169 / Case",
       "fits": "Mercury Instruments meters",
       "desc": "Specialized instrument drive cover designed for Mercury meters, providing reliable protection.",
-      "images": ["/products/m110os.png"]
+      "images": ["/products/m-110-os-instrument-drive-cover.png"]
     },
     {
       "id": "m110",
@@ -993,7 +1136,10 @@
         "Takes the Snap Seal #1 (SS #1) security seal (sold separately)"
       ],
       "desc": "Specialized instrument drive cover designed for Mercury meters, providing reliable protection. Takes the SS #1 Snap Seal security seal.",
-      "images": ["/products/m110.webp", "/products/m110-1.webp"],
+      "images": [
+        "/products/m-110-instrument-drive-cover-angled-view.webp",
+        "/products/m-110-instrument-drive-cover-front-view.webp"
+      ],
       "imageViews": ["angled view", "front view"]
     },
     {
@@ -1007,7 +1153,7 @@
       "pack": "400 / Case",
       "fits": "Universal relief piping",
       "desc": "Screen-protected regulator vent designed to prevent bugs and debris from entering and compromising meter interiors.",
-      "images": ["/products/rv250.png"]
+      "images": ["/products/rv-250-regulator-vent.png"]
     },
     {
       "id": "custom",

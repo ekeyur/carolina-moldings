@@ -116,6 +116,12 @@ function packSentence(pack?: string): string {
   return /\d/.test(pack) ? `Packaged ${pack.toLowerCase()}. ` : "";
 }
 
+/**
+ * Parts whose alternate numbers are "compatible with", not direct
+ * replacements (the owner's call for the Itron MLD numbers).
+ */
+const COMPATIBLE_NOT_REPLACEMENT = new Set(["a100g", "r100g", "i100g"]);
+
 function crossRefs(product: Product): CopyParagraph | null {
   const names = product.altNames ?? [];
   const refs = (product.altPartNos ?? []).flatMap((s) => s.split(/,\s*/));
@@ -124,7 +130,9 @@ function crossRefs(product: Product): CopyParagraph | null {
   if (names.length) parts.push(`Also known as: ${names.join(", ")}.`);
   if (refs.length)
     parts.push(
-      `It cross-references ${plural(refs.length, "part number", "part numbers")} ${refs.join(", ")}.`,
+      COMPATIBLE_NOT_REPLACEMENT.has(product.id)
+        ? `It is compatible with Itron 100G ${plural(refs.length, "part number", "part numbers")} ${refs.join(", ")}.`
+        : `It cross-references ${plural(refs.length, "part number", "part numbers")} ${refs.join(", ")}.`,
     );
   return [parts.join(" ")];
 }

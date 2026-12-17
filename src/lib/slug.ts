@@ -12,7 +12,7 @@ export function slugify(value: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
-type SluggableProduct = { name: string; fits?: string };
+type SluggableProduct = { name: string; fits?: string; slug?: string };
 
 /**
  * Human-readable `fits` string. The data uses an em-dash to mean
@@ -40,6 +40,8 @@ function fitsSlug(fits: string): string {
  * `a-100g-index-cover-fits-itron-100g-endpoints-for-american-meters`.
  */
 export function productSlug(product: SluggableProduct): string {
+  // A hand-picked slug wins — for parts whose generated one is too long.
+  if (product.slug) return product.slug;
   const base = slugify(product.name);
   const fits = product.fits ? fitsSlug(product.fits) : "";
   return fits ? `${base}-fits-${fits}` : base;

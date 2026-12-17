@@ -1,10 +1,11 @@
 import type { NextConfig } from "next";
 import catalog from "./src/data/carolina-products.json";
 import { legacyProductSlug, productSlug } from "./src/lib/slug";
+import renamedImages from "./src/data/image-redirects.json";
 
 /** 301 old name-only product URLs to the new compatibility slugs. */
 const productRedirects = (
-  catalog.products as { name: string; fits?: string }[]
+  catalog.products as { name: string; fits?: string; slug?: string }[]
 )
   .map((p) => ({ from: legacyProductSlug(p), to: productSlug(p) }))
   .filter((r) => r.from !== r.to)
@@ -62,6 +63,22 @@ const renamedRedirects = [
     "ts-plug-red-fits-rockwell-covers-cups-top-castings",
   ],
   ["ts-plug", "ts-plug-red-fits-rockwell-covers-cups-top-castings"],
+  // 100G covers renamed to "100G Datalogging Index Cover …" (the searched name).
+  [
+    "100g-a-index-cover-fits-itron-100g-500g-550g-endpoints-for-american-meters",
+    "100g-a-datalogging-index-cover-american-elster-mld-0200-002",
+  ],
+  ["100g-a-index-cover", "100g-a-datalogging-index-cover-american-elster-mld-0200-002"],
+  [
+    "100g-r-index-cover-fits-itron-100g-500g-550g-endpoints-for-rockwell-meters",
+    "100g-r-datalogging-index-cover-sensus-rockwell-mld-0200-006",
+  ],
+  ["100g-r-index-cover", "100g-r-datalogging-index-cover-sensus-rockwell-mld-0200-006"],
+  [
+    "100g-i-index-cover-fits-itron-100g-500g-endpoints-for-itron-meters",
+    "100g-i-datalogging-index-cover-itron-sprague-mld-0200-014",
+  ],
+  ["100g-i-index-cover", "100g-i-datalogging-index-cover-itron-sprague-mld-0200-014"],
   // 30-S renamed to "Combo Head"; 36-S renamed to "Phillips".
   [
     "30-s-index-cover-screw-fits-a-101-a-101-os",
@@ -85,6 +102,11 @@ const renamedRedirects = [
   permanent: true,
 }));
 
+/** Product photos renamed to descriptive file names — keep old image URLs working. */
+const imageRedirects = Object.entries(
+  renamedImages as Record<string, string>,
+).map(([source, destination]) => ({ source, destination, permanent: true }));
+
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
@@ -93,7 +115,12 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return [...productRedirects, ...renamedRedirects, ...discontinuedRedirects];
+    return [
+      ...productRedirects,
+      ...renamedRedirects,
+      ...discontinuedRedirects,
+      ...imageRedirects,
+    ];
   },
 };
 

@@ -10,6 +10,8 @@ export type Product = {
   name: string;
   /** Other names the part is known by ("Combo Head Screw for Index Box"). */
   altNames?: string[];
+  /** Overrides the generated URL slug (name + fits). Add a redirect in next.config.ts when setting it on a live product. */
+  slug?: string;
   partNo: string;
   /** OEM / competitor cross-reference numbers this part replaces. */
   altPartNos?: string[];
