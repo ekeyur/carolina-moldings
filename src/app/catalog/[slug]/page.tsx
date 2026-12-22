@@ -244,7 +244,7 @@ export default async function ProductPage({
             {product.brand || category?.name || "Gas Meter Part"}
           </p>
           <h1 className="font-heading font-extrabold text-navy text-2xl sm:text-3xl leading-tight">
-            {product.name}
+            {product.h1 ?? product.name}
           </h1>
           <div>
             <span className="bg-navy text-white font-mono-brand text-xs font-semibold px-3 py-1.5 rounded-[3px] tracking-wider">

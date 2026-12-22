@@ -1,6 +1,7 @@
 import catalogData from "@/data/carolina-products.json";
 import type { CatalogData, Category, Product } from "@/types/product";
 import { legacyProductSlug, productSlug, slugify } from "./slug";
+import { sealCompatibility } from "@/data/screw-compatibility";
 
 const data = catalogData as CatalogData;
 
@@ -110,8 +111,19 @@ function brandHaystack(p: Product): string {
   return `${p.fits ?? ""} ${p.name} ${p.desc ?? ""}`;
 }
 
+/**
+ * Products for a brand page: anything whose text names the brand, plus every
+ * seal the brand's covers and cups take (seal "fits" lists name part numbers,
+ * not brands, so SS #1 / Tophat would otherwise be missing from the list
+ * while the brand's fit table calls for them).
+ */
 export function productsForBrand(brand: MeterBrand): Product[] {
-  return products.filter((p) => brand.match.test(brandHaystack(p)));
+  const direct = products.filter((p) => brand.match.test(brandHaystack(p)));
+  const ids = new Set(direct.map((p) => p.id));
+  const seals = new Set(direct.flatMap((p) => sealCompatibility[p.id] ?? []));
+  return products.filter(
+    (p) => ids.has(p.id) || (p.cat === "tamper" && seals.has(p.partNo)),
+  );
 }
 
 /** The first meter brand a product is associated with, if any. */

@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 const brands = [
   {
     name: "American / Honeywell",
-    desc: "Index covers and security products for American AL-175, AL-425, and Honeywell meter families.",
+    desc: "Index covers and security products for American AC-250, AL-425, AL-800 and Honeywell meter families.",
     href: "/catalog/brand/american-honeywell",
     image: "/meters/american-honeywell.png",
   },

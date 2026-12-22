@@ -116,6 +116,20 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // One host: canonical tags point at the bare domain, so 301 www to it.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.carolinamoldings.com" }],
+        destination: "https://carolinamoldings.com/:path*",
+        permanent: true,
+      },
+      // Files from the old site builder (e.g. the 2023 PDF catalog) that
+      // search engines still have indexed.
+      {
+        source: "/__static/:path*",
+        destination: "/catalog",
+        permanent: true,
+      },
       ...productRedirects,
       ...renamedRedirects,
       ...discontinuedRedirects,
