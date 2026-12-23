@@ -45,6 +45,7 @@ export function Footer() {
                 { href: "/catalog/category/tamper", label: "Security System" },
                 { href: "/gas-meter-covers", label: "Gas Meter Covers" },
                 { href: "/catalog/category/index", label: "Index Covers" },
+                { href: "/itron-100g-datalogging", label: "Itron 100G Covers" },
                 { href: "/catalog/category/screws", label: "Meter Screws" },
                 { href: "/nuts-and-swivels", label: "Nuts & Swivels" },
                 { href: "/catalog", label: "Full Catalog" },

@@ -21,6 +21,7 @@ import { cn } from "@/lib/utils";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/catalog", label: "Catalog" },
+  { href: "/itron-100g-datalogging", label: "Itron 100G" },
   { href: "/nuts-and-swivels", label: "Nuts & Swivels" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

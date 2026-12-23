@@ -70,6 +70,19 @@ export function MeterPartsIndex() {
                   550G endpoints.
                 </p>
               </li>
+              <li>
+                <Link
+                  href="/itron-100g-datalogging"
+                  className="group inline-flex items-center gap-1.5 font-heading font-bold text-navy hover:text-carolina transition-colors"
+                >
+                  <span>Itron 100G datalogging index covers (MLD-0200-002, -006, -014)</span>
+                  <ArrowRight className="h-4 w-4 group-hover:translate-x-0.5 transition-transform" />
+                </Link>
+                <p className="text-slate-500 text-sm mt-1">
+                  100G-A, 100G-R and 100G-I covers for American, Rockwell and
+                  Sprague meters, with Tophat tamper seals.
+                </p>
+              </li>
             </ul>
           </div>
 

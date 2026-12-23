@@ -130,6 +130,19 @@ const nextConfig: NextConfig = {
         destination: "/catalog",
         permanent: true,
       },
+      // Old-site category pages. Only exact paths: /products/* also serves
+      // today's product photos from public/products, so no catch-all here.
+      // Add more as Search Console's "Not found (404)" report lists them.
+      {
+        source: "/products/itron-index-covers",
+        destination: "/itron-100g-datalogging",
+        permanent: true,
+      },
+      {
+        source: "/products/paint-covers",
+        destination: "/catalog/category/paint",
+        permanent: true,
+      },
       ...productRedirects,
       ...renamedRedirects,
       ...discontinuedRedirects,
